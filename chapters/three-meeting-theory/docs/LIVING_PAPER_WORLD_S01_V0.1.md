@@ -1,6 +1,6 @@
 # Living Paper World · Three Meeting Theory · S01 v0.1
 
-**State:** Candidate digital-reading experiment / editorial review only. Not author-approved, release-approved, or publicly verified.
+**State:** Candidate digital-reading experiment. **Author-approved S01 design direction:** sunflower-yellow dress as a visual motif from the first meeting (scoped decision below). Specific rendered assets, full scene composition, release and public verification remain unapproved.
 
 **Accountable book chapter:** `three-meeting-theory`, v2 Chapter 18 (original edition Chapter 15). Technical/visual derivative for JS review; JP retains manuscript, canon, edition and publication approvals.
 
@@ -14,7 +14,18 @@ S01 visualizes the *hypothetical* first encounter in the paragraph beginning `L�
 - **After:** the boy has continued left and the girl has continued right; their positions are swapped. They do not stop, turn, look back, or recognize one another.
 - **Caption:** `we are just background characters`, quoted from the selected manuscript. No new narrator or memoir event is added.
 
-These are separate AI-generated stills, **not** a motion sequence or clean animation rig. The sunflower-yellow dress is a proposed visual motif borrowing the chapter's closing hope, **not a factual claim that she wore it in an actual first encounter**. The world is a paper-theatre proposal: blue night, connected city façades, street, and an open horizontal book. The unchanged S00/cover portal remains a separate visual system.
+These are separate AI-generated stills, **not** a motion sequence or clean animation rig. The sunflower-yellow dress is an **author-approved visual motif from S01 onward**, borrowing the chapter's closing hope. It is **not a factual claim that she wore it in an actual first encounter**. The world is a paper-theatre proposal: blue night, connected city façades, street, and an open horizontal book. The unchanged S00/cover portal remains a separate visual system.
+
+### Author design decision (L2)
+
+- **Event ID:** `JP-TMT-S01-DRESS-20261130-01`
+- **Actor:** Jason (author / founder), direct project-conversation approval on **2026-11-30, Asia/Ho_Chi_Minh**.
+- **Source evidence:** Author message: “For S01, keep the sunflower dress as a visual motif from the first meeting. Let's approve that direction before S02.”
+- **Approval scope:** **Author-approved design direction only** — preserve the sunflower-yellow dress in S01 as a recurring visual signal. It may be considered in S02 continuity planning, subject to a separate S02 scene review. This is metaphorical visual language, not a memoir fact.
+- **Exact candidate version reviewed:** S01 v0.1 `before.png` / `after.png` and corresponding WebP exports listed below; draft branch head at decision: `383cb428484e5bde52facbae042fbaccabac3a25`.
+- **Outcome:** Keep the dress motif; no image regeneration required for this specific choice. Other aspects of the S01 artwork are still candidate and the PR remains draft.
+- **Not authorized:** Manuscript rewrite; approval of every pixel, caption or movement; asset release; merge into `main`; public website deployment; new edition or audience.
+- **Next action:** Use the approved motif as one constraint when reviewing S01 and designing candidate S02; obtain separate scene-level and exact-version release approvals.
 
 ### Assets and provenance
 
@@ -29,9 +40,9 @@ The WebP derivatives were optimized from their corresponding PNG concept files. 
 
 ### Review and release gates
 
-1. **Editorial:** author judges whether the book-world aesthetic, characters, dress motif and manuscript-anchor placement fit the chapter. Proposed only until explicit author selection.
+1. **Editorial:** the dress-as-recurring-motif direction is author-approved in the scoped record above; overall book-world aesthetics, character resemblance, other scene details and manuscript-anchor placement remain candidate until further author selection.
 2. **Continuity:** if approved for further production, create a controlled motion/asset rig or consistent scene plates; the two stills alone are insufficient to certify moving shoulder-to-shoulder choreography.
 3. **Technical:** verify desktop and mobile layout, before/after button accessibility, build and source integrity tests.
 4. **Release:** separately approve the exact asset version, audience and deployment; no merge to public `main` or production deployment is implied by this experiment.
 
-**Next:** seek explicit author approval or change requests for S01 before producing S02 (the second encounter) or expanding across the book. Do not represent unapproved generated frames as factual memoir illustrations.
+**Next:** retain the approved S01 sunflower-dress direction while separately reviewing S01's remaining details and developing S02 (the second encounter) as a candidate. Do not assume scene or release approval from the motif choice. Do not represent unapproved generated frames as factual memoir illustrations.
