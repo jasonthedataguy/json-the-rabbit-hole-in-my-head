@@ -1562,6 +1562,18 @@
       "provenance": "Author asset archive: chapters/three-meeting-theory/artwork/main-book/centre-scene.webp. Stationary centre for the rotating main-book ring."
     },
     {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s01-v0.1/before.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s01-v0.1/before.webp",
+      "sha256_at_intake": "21ec59d42978a753efaf67587f7b2e9b6a934b39393348f52831897ee727f900",
+      "provenance": "AI-generated candidate S01 v0.1, first-meeting before frame. Private editorial experiment, not author-approved; original PNG at chapters/three-meeting-theory/artwork/source/concepts/s01-v0.1/before.png."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s01-v0.1/after.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s01-v0.1/after.webp",
+      "sha256_at_intake": "db0197d99b3c62f99250eaa6120d320f4185c936cd0929210ee70b8cadc2a358",
+      "provenance": "AI-generated candidate S01 v0.1, first-meeting after frame. Private editorial experiment, not author-approved; original PNG at chapters/three-meeting-theory/artwork/source/concepts/s01-v0.1/after.png."
+    },
+    {
       "source": "shared/artwork/digital-book/dating-algorithm/mainBook.webp",
       "public_path": "assets/digital-book/dating-algorithm/mainBook.webp",
       "sha256_at_intake": "efb4fe90f32b53021ca6944a4d869245d9a1a98dad8f7ae6892f247824d53745",

@@ -250,7 +250,26 @@ export const digitalArt = Object.freeze({
     "hero": "assets/digital-book/three-meeting-theory/hero.webp?v=19c7af3842bd",
     "inline": "assets/digital-book/three-meeting-theory/inline.webp?v=86ed3eafa549",
     "centre": "assets/digital-book/three-meeting-theory/centre.webp?v=37a0a022daaf",
-    "extras": []
+    "extras": [],
+    "worldScenes": [
+      {
+        "id": "S01",
+        "anchor": "Lần gặp đầu tiên,",
+        "caption": "we are just background characters",
+        "frames": [
+          {
+            "label": "Before",
+            "src": "assets/digital-book/three-meeting-theory/world-s01-v0.1/before.webp?v=21ec59d42978",
+            "alt": "Concept frame before an unnoticed crossing: a girl in a sunflower-yellow dress walks right from the left of a paper city; a boy walks left from the right."
+          },
+          {
+            "label": "After",
+            "src": "assets/digital-book/three-meeting-theory/world-s01-v0.1/after.webp?v=db0197d99b3c",
+            "alt": "Concept frame after the unnoticed crossing: the boy continues left and the girl continues right, their positions swapped without either turning back."
+          }
+        ]
+      }
+    ]
   },
   "dating-algorithm": {
     "mainBook": "assets/digital-book/dating-algorithm/mainBook.webp?v=efb4fe90f32b",
