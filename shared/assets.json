@@ -1574,6 +1574,18 @@
       "provenance": "AI-generated candidate S01 v0.1, first-meeting after frame. Private editorial experiment, not author-approved; original PNG at chapters/three-meeting-theory/artwork/source/concepts/s01-v0.1/after.png."
     },
     {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s02-v0.1/spark.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s02-v0.1/spark.webp",
+      "sha256_at_intake": "fd70ca08af90e26f869889d6f3935457b915be5ea9b46a62eb94444eba0eab21",
+      "provenance": "AI-generated candidate S02 v0.1 The Spark. Continued from S01 paper city; sunflower dress motif approved as a direction, but exact S02 composition not author-approved. Original PNG at chapters/three-meeting-theory/artwork/source/concepts/s02-v0.1/spark.png."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s02-v0.1/bad-timing.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s02-v0.1/bad-timing.webp",
+      "sha256_at_intake": "fbe94114438b5f07f92ee8ec0cca28705e6969784144e62997ca71d9a753826e",
+      "provenance": "AI-generated candidate S02 v0.1 Bad Timing. Same café/paper book, separated paths and clock-hand shadows; exact image not approved for public release. Original PNG at chapters/three-meeting-theory/artwork/source/concepts/s02-v0.1/bad-timing.png."
+    },
+    {
       "source": "shared/artwork/digital-book/dating-algorithm/mainBook.webp",
       "public_path": "assets/digital-book/dating-algorithm/mainBook.webp",
       "sha256_at_intake": "efb4fe90f32b53021ca6944a4d869245d9a1a98dad8f7ae6892f247824d53745",

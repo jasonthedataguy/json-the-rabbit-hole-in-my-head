@@ -268,6 +268,23 @@ export const digitalArt = Object.freeze({
             "alt": "Concept frame after the unnoticed crossing: the boy continues left and the girl continues right, their positions swapped without either turning back."
           }
         ]
+      },
+      {
+        "id": "S02",
+        "anchor": "Lần gặp thứ hai,",
+        "caption": "with a spark between both of us",
+        "frames": [
+          {
+            "label": "The Spark",
+            "src": "assets/digital-book/three-meeting-theory/world-s02-v0.1/spark.webp?v=fd70ca08af90",
+            "alt": "In the same horizontal paper-book city, the girl in her sunflower-yellow dress and the boy in navy meet over a shared map at a warm café table; a subtle spark glows between them."
+          },
+          {
+            "label": "Bad Timing",
+            "src": "assets/digital-book/three-meeting-theory/world-s02-v0.1/bad-timing.webp?v=fbe94114438b",
+            "alt": "The café table is empty except for two cups and their shared map; the girl continues left and the boy right along diverging paper streets, with clock-hand shadows implying bad timing."
+          }
+        ]
       }
     ]
   },

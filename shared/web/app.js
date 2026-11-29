@@ -2,7 +2,7 @@ import { chapters, renderIcon, renderPortal, renderPortalScene } from './chapter
 import { identity, introduction, parts, chapterNotes } from './book.js?v=30';
 import { PortalRing } from './ring.js?v=10';
 import { renderPortalPicture, renderPortalFrame, renderFramedPortal } from './portal-art.js?v=59';
-import { digitalArt, digitalCoverPortal, digitalCoverRing, digitalCoverJason } from './digital-art.js?v=10';
+import { digitalArt, digitalCoverPortal, digitalCoverRing, digitalCoverJason } from './digital-art.js?v=11';
 import { commerce } from './commerce.js?v=1';
 
 const $ = selector => document.querySelector(selector);
@@ -44,7 +44,7 @@ const chapterArtCopy = {
 function insertBodyArt(prose,slug,cover=false){
   const art=digitalArt[slug];if(!art||!prose)return;
   const paragraphs=[...prose.children].filter(node=>node.tagName==='P');
-  // Three Meeting Theory S01 is a candidate visual experiment, not an edit to
+  // Three Meeting Theory's S01/S02 are candidate visual experiments, not edits to
   // the approved chapter or the established rotating chapter portal.
   if(slug==='three-meeting-theory'&&Array.isArray(art.worldScenes)){
     let inserted=0;
