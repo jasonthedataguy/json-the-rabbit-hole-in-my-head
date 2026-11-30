@@ -103,9 +103,9 @@ class FashionReaderArtTests(unittest.TestCase):
         self.assertNotIn("clip-path:circle(48.7% at 50% 50%)", style)
         # Cache keys move with other chapters' reader changes; the Fashion
         # placements and locked asset versions above remain unchanged.
-        self.assertIn("app.js?v=90", index)
+        self.assertIn("app.js?v=91", index)
         self.assertIn("style.css?v=65", index)
-        self.assertIn("./digital-art.js?v=11", app)
+        self.assertIn("./digital-art.js?v=12", app)
         self.assertIn("cover.css?v=57", index)
         cover = (ROOT / "shared/web/cover.css").read_text(encoding="utf-8")
         self.assertIn("dataset.portalSlug=page.chapter?.slug || page.kind", app)

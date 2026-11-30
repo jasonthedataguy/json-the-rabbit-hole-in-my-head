@@ -259,13 +259,13 @@ export const digitalArt = Object.freeze({
         "frames": [
           {
             "label": "Before",
-            "src": "assets/digital-book/three-meeting-theory/world-s01-v0.1/before.webp?v=21ec59d42978",
-            "alt": "Concept frame before an unnoticed crossing: a girl in a sunflower-yellow dress walks right from the left of a paper city; a boy walks left from the right."
+            "src": "assets/digital-book/three-meeting-theory/world-s01-v0.2/before.webp?v=4555c95e6113",
+            "alt": "Portal-matched paper city at coral dusk: the sunflower-dress girl walks right from the left bank, and the navy-clothed boy walks left from the red-awning café, unaware of each other."
           },
           {
             "label": "After",
-            "src": "assets/digital-book/three-meeting-theory/world-s01-v0.1/after.webp?v=db0197d99b3c",
-            "alt": "Concept frame after the unnoticed crossing: the boy continues left and the girl continues right, their positions swapped without either turning back."
+            "src": "assets/digital-book/three-meeting-theory/world-s01-v0.2/after.webp?v=647a2be4b798",
+            "alt": "The same portal-matched river and open book after an unnoticed crossing: the boy continues left and the girl in sunflower yellow continues right without either looking back."
           }
         ]
       },
@@ -276,13 +276,13 @@ export const digitalArt = Object.freeze({
         "frames": [
           {
             "label": "The Spark",
-            "src": "assets/digital-book/three-meeting-theory/world-s02-v0.1/spark.webp?v=fd70ca08af90",
-            "alt": "In the same horizontal paper-book city, the girl in her sunflower-yellow dress and the boy in navy meet over a shared map at a warm café table; a subtle spark glows between them."
+            "src": "assets/digital-book/three-meeting-theory/world-s02-v0.2/spark.webp?v=d1cdfa0ef0b2",
+            "alt": "In the same city from the original chapter portal, the sunflower-dress girl and navy-clothed boy meet over a shared map at the red-awning riverside café, with a subtle spark between them."
           },
           {
             "label": "Bad Timing",
-            "src": "assets/digital-book/three-meeting-theory/world-s02-v0.1/bad-timing.webp?v=fbe94114438b",
-            "alt": "The café table is empty except for two cups and their shared map; the girl continues left and the boy right along diverging paper streets, with clock-hand shadows implying bad timing."
+            "src": "assets/digital-book/three-meeting-theory/world-s02-v0.2/bad-timing.webp?v=8f099c64296b",
+            "alt": "The same red-awning café table is empty except for their map, two cups and a sunflower; the girl walks left and the boy right along the paper riverfront as timing separates them."
           }
         ]
       }

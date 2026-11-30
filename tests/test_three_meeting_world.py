@@ -37,7 +37,7 @@ class ThreeMeetingWorldTests(unittest.TestCase):
             self.assertEqual(scene["caption"], caption)
             self.assertEqual([frame["label"] for frame in scene["frames"]], labels)
             for frame in scene["frames"]:
-                self.assertIn(f"world-{scene['id'].lower()}-v0.1/", frame["src"])
+                self.assertIn(f"world-{scene['id'].lower()}-v0.2/", frame["src"])
                 self.assertTrue(frame["alt"])
 
     def test_exact_registered_exports_and_original_sources(self):
@@ -51,7 +51,7 @@ class ThreeMeetingWorldTests(unittest.TestCase):
                 self.assertTrue(export.is_file())
                 self.assertEqual(hashlib.sha256(export.read_bytes()).hexdigest(), asset["sha256_at_intake"])
                 self.assertEqual(cache_key, asset["sha256_at_intake"][:12])
-                source = CHAPTER / "artwork/source/concepts" / f"{scene['id'].lower()}-v0.1" / (Path(public_path).stem + ".png")
+                source = CHAPTER / "artwork/source/concepts" / f"{scene['id'].lower()}-v0.2" / (Path(public_path).stem + ".png")
                 self.assertTrue(source.is_file())
 
     def test_reader_controls_do_not_rewrite_portal(self):
@@ -62,6 +62,28 @@ class ThreeMeetingWorldTests(unittest.TestCase):
         self.assertIn("image.hidden=index!==selected", app)
         self.assertIn(".paper-world-frames img[hidden]", style)
         self.assertIn('"mainBook"', json.dumps(self.art))
+
+    def test_original_portal_bytes_stay_locked(self):
+        folder = ROOT / "shared/artwork/digital-book/three-meeting-theory"
+        expected = {
+            "mainBook.webp": "486273a870b1baac50d4f0f8dcd78dcc74c620b78d571cdafe5b357a97810b74",
+            "map.webp": "bd606a107dff1178daea391fe6d74f2747da70de3071d1f80c38efb4c76f004d",
+            "opening.webp": "2de3cf2d019837a17dabbc7470ee4189c16f7b6acfe16cc525ec58bf1b8e1df4",
+            "hero.webp": "19c7af3842bd6df2dec064395846d8412af62535f4ef568490bb7c1c7afbfdba",
+            "centre.webp": "37a0a022daaffc19a749c103f2356eefa4b0f787cc46a5f736fd83e795b754ad",
+        }
+        for name, digest in expected.items():
+            with self.subTest(portal=name):
+                self.assertEqual(hashlib.sha256((folder / name).read_bytes()).hexdigest(), digest)
+
+    def test_v01_concepts_remain_available_as_history(self):
+        for scene_id, frames in [("s01", ["before", "after"]),
+                                 ("s02", ["spark", "bad-timing"])]:
+            for frame in frames:
+                with self.subTest(scene=scene_id, frame=frame):
+                    self.assertTrue((CHAPTER / f"artwork/source/concepts/{scene_id}-v0.1/{frame}.png").is_file())
+                    old = f"assets/digital-book/three-meeting-theory/world-{scene_id}-v0.1/{frame}.webp"
+                    self.assertEqual(len([asset for asset in self.manifest if asset["public_path"] == old]), 1)
 
 
 if __name__ == "__main__":
