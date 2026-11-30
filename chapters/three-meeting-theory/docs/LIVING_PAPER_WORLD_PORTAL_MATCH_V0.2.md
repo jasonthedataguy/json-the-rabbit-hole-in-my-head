@@ -10,7 +10,7 @@
 
 - **Event ID:** `JP-TMT-PORTAL-CONTINUITY-20261130-01`
 - **Actor / evidence:** Jason (founder/author), project conversation 2026-11-30: “maybe you should rebuild the S1 S2 and keep the portal”.
-- **Approved direction:** Preserve the *existing* Three Meeting Theory portal and instead rebuild S01/S02 illustrations around the same illustrated world. Maintain the separately approved sunflower-yellow dress motif from S01 (`JP-TMT-S01-DRESS-20261130-01`).
+- **Requested experimental direction:** Preserve the *existing* Three Meeting Theory portal and instead rebuild S01/S02 illustrations around the same illustrated world. Maintain the separately approved sunflower-yellow dress motif from S01 (`JP-TMT-S01-DRESS-20261130-01`). This request is not approval of the produced scenes.
 - **Outcome:** Four new v0.2 candidate frames, with v0.1 retained untouched. The reader's two scene pairs point to v0.2 in this draft branch. Their exact image bytes, characters and public publication are **not** implicitly approved by this design instruction.
 - **Next:** Author review and desktop/mobile QA, then separately scoped exact-version release authorization if selected. Do not merge or deploy as a consequence of this production step.
 
