@@ -250,7 +250,43 @@ export const digitalArt = Object.freeze({
     "hero": "assets/digital-book/three-meeting-theory/hero.webp?v=19c7af3842bd",
     "inline": "assets/digital-book/three-meeting-theory/inline.webp?v=86ed3eafa549",
     "centre": "assets/digital-book/three-meeting-theory/centre.webp?v=37a0a022daaf",
-    "extras": []
+    "extras": [],
+    "worldScenes": [
+      {
+        "id": "S01",
+        "anchor": "Lần gặp đầu tiên,",
+        "caption": "we are just background characters",
+        "frames": [
+          {
+            "label": "Before",
+            "src": "assets/digital-book/three-meeting-theory/world-s01-v0.2/before.webp?v=4555c95e6113",
+            "alt": "Portal-matched paper city at coral dusk: the sunflower-dress girl walks right from the left bank, and the navy-clothed boy walks left from the red-awning café, unaware of each other."
+          },
+          {
+            "label": "After",
+            "src": "assets/digital-book/three-meeting-theory/world-s01-v0.2/after.webp?v=647a2be4b798",
+            "alt": "The same portal-matched river and open book after an unnoticed crossing: the boy continues left and the girl in sunflower yellow continues right without either looking back."
+          }
+        ]
+      },
+      {
+        "id": "S02",
+        "anchor": "Lần gặp thứ hai,",
+        "caption": "with a spark between both of us",
+        "frames": [
+          {
+            "label": "The Spark",
+            "src": "assets/digital-book/three-meeting-theory/world-s02-v0.2/spark.webp?v=d1cdfa0ef0b2",
+            "alt": "In the same city from the original chapter portal, the sunflower-dress girl and navy-clothed boy meet over a shared map at the red-awning riverside café, with a subtle spark between them."
+          },
+          {
+            "label": "Bad Timing",
+            "src": "assets/digital-book/three-meeting-theory/world-s02-v0.2/bad-timing.webp?v=8f099c64296b",
+            "alt": "The same red-awning café table is empty except for their map, two cups and a sunflower; the girl walks left and the boy right along the paper riverfront as timing separates them."
+          }
+        ]
+      }
+    ]
   },
   "dating-algorithm": {
     "mainBook": "assets/digital-book/dating-algorithm/mainBook.webp?v=efb4fe90f32b",

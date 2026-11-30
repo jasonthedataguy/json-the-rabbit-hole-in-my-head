@@ -2,7 +2,7 @@ import { chapters, renderIcon, renderPortal, renderPortalScene } from './chapter
 import { identity, introduction, parts, chapterNotes } from './book.js?v=30';
 import { PortalRing } from './ring.js?v=10';
 import { renderPortalPicture, renderPortalFrame, renderFramedPortal } from './portal-art.js?v=59';
-import { digitalArt, digitalCoverPortal, digitalCoverRing, digitalCoverJason } from './digital-art.js?v=9';
+import { digitalArt, digitalCoverPortal, digitalCoverRing, digitalCoverJason } from './digital-art.js?v=12';
 import { commerce } from './commerce.js?v=1';
 
 const $ = selector => document.querySelector(selector);
@@ -44,6 +44,32 @@ const chapterArtCopy = {
 function insertBodyArt(prose,slug,cover=false){
   const art=digitalArt[slug];if(!art||!prose)return;
   const paragraphs=[...prose.children].filter(node=>node.tagName==='P');
+  // Three Meeting Theory's S01/S02 are candidate visual experiments, not edits to
+  // the approved chapter or the established rotating chapter portal.
+  if(slug==='three-meeting-theory'&&Array.isArray(art.worldScenes)){
+    let inserted=0;
+    for(const scene of art.worldScenes){
+      const anchor=paragraphs.find(node=>node.textContent.normalize('NFC').replace(/\s+/g,' ').includes(scene.anchor.normalize('NFC')));
+      if(!anchor){console.warn('Missing Three Meeting world anchor:',scene.id);continue;}
+      const figure=document.createElement('figure');
+      figure.className='digital-book-inline digital-book-paper-world'+(cover?' digital-book-inline-cover':'');
+      figure.dataset.artId=scene.id;
+      const frames=scene.frames.map((frame,index)=>`<img src="${esc(frame.src)}" alt="${esc(frame.alt)}" width="1672" height="941" loading="lazy" decoding="async"${index?' hidden':''}>`).join('');
+      const buttons=scene.frames.map((frame,index)=>`<button type="button" aria-pressed="${index===0?'true':'false'}" data-frame="${index}">${esc(frame.label)}</button>`).join('');
+      figure.innerHTML=`<div class="paper-world-heading"><span class="paper-world-scene-id">${esc(scene.id)} · Living Paper World</span><span class="paper-world-preview">Concept preview</span></div><div class="paper-world-frames">${frames}</div><div class="paper-world-controls" role="group" aria-label="${esc(scene.id)} scene frame">${buttons}</div><figcaption>${esc(scene.caption)}</figcaption>`;
+      const images=[...figure.querySelectorAll('.paper-world-frames img')];
+      for(const button of figure.querySelectorAll('.paper-world-controls button')){
+        button.addEventListener('click',()=>{
+          const selected=Number(button.dataset.frame);
+          images.forEach((image,index)=>{image.hidden=index!==selected;});
+          for(const control of figure.querySelectorAll('.paper-world-controls button'))control.setAttribute('aria-pressed',String(control===button));
+        });
+      }
+      anchor.after(figure);
+      inserted++;
+    }
+    if(inserted)return;
+  }
   // Fashion V0.5: exact manuscript-anchored illustrations, not fixed paragraph offsets.
   // This leaves all other chapter placement behaviour untouched.
   if(slug==='fashion'&&Array.isArray(art.placements)){

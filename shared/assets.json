@@ -1562,6 +1562,54 @@
       "provenance": "Author asset archive: chapters/three-meeting-theory/artwork/main-book/centre-scene.webp. Stationary centre for the rotating main-book ring."
     },
     {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s01-v0.1/before.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s01-v0.1/before.webp",
+      "sha256_at_intake": "21ec59d42978a753efaf67587f7b2e9b6a934b39393348f52831897ee727f900",
+      "provenance": "AI-generated candidate S01 v0.1, first-meeting before frame. Private editorial experiment, not author-approved; original PNG at chapters/three-meeting-theory/artwork/source/concepts/s01-v0.1/before.png."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s01-v0.1/after.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s01-v0.1/after.webp",
+      "sha256_at_intake": "db0197d99b3c62f99250eaa6120d320f4185c936cd0929210ee70b8cadc2a358",
+      "provenance": "AI-generated candidate S01 v0.1, first-meeting after frame. Private editorial experiment, not author-approved; original PNG at chapters/three-meeting-theory/artwork/source/concepts/s01-v0.1/after.png."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s02-v0.1/spark.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s02-v0.1/spark.webp",
+      "sha256_at_intake": "fd70ca08af90e26f869889d6f3935457b915be5ea9b46a62eb94444eba0eab21",
+      "provenance": "AI-generated candidate S02 v0.1 The Spark. Continued from S01 paper city; sunflower dress motif approved as a direction, but exact S02 composition not author-approved. Original PNG at chapters/three-meeting-theory/artwork/source/concepts/s02-v0.1/spark.png."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s02-v0.1/bad-timing.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s02-v0.1/bad-timing.webp",
+      "sha256_at_intake": "fbe94114438b5f07f92ee8ec0cca28705e6969784144e62997ca71d9a753826e",
+      "provenance": "AI-generated candidate S02 v0.1 Bad Timing. Same café/paper book, separated paths and clock-hand shadows; exact image not approved for public release. Original PNG at chapters/three-meeting-theory/artwork/source/concepts/s02-v0.1/bad-timing.png."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s01-v0.2/before.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s01-v0.2/before.webp",
+      "sha256_at_intake": "4555c95e61136b122ec96f8e92d8b2a4b30bba6b45b0232924bc177347daa116",
+      "provenance": "AI-generated candidate S01 v0.2, portal-aligned before frame. Rebuilt against the retained original chapter portal hero, preserving its river bridge, skyline, red café and paper collage; source PNG at chapters/three-meeting-theory/artwork/source/concepts/s01-v0.2/before.png. Not release-approved."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s01-v0.2/after.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s01-v0.2/after.webp",
+      "sha256_at_intake": "647a2be4b798fbc8a475ba0c418fdb2b5eb60a8c4631c002ec610aae086bb297",
+      "provenance": "AI-generated candidate S01 v0.2, portal-aligned after frame; same city with character positions swapped after unnoticed crossing. Source PNG at chapters/three-meeting-theory/artwork/source/concepts/s01-v0.2/after.png. Not release-approved."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s02-v0.2/spark.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s02-v0.2/spark.webp",
+      "sha256_at_intake": "d1cdfa0ef0b28bc3098cae531b6f2c24cc4580ecc9081d9f6138ede2e7c3af57",
+      "provenance": "AI-generated candidate S02 v0.2 Spark frame. Connection at the very same red café in original chapter portal's world. Source PNG at chapters/three-meeting-theory/artwork/source/concepts/s02-v0.2/spark.png. Not author-approved exact asset."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/exports/world-s02-v0.2/bad-timing.webp",
+      "public_path": "assets/digital-book/three-meeting-theory/world-s02-v0.2/bad-timing.webp",
+      "sha256_at_intake": "8f099c64296b649ae2280ab13667dd4362242023b47b73499607429e87ac6e4e",
+      "provenance": "AI-generated candidate S02 v0.2 Bad Timing frame. Same café table left with two cups and a shared map, characters departing. Source PNG at chapters/three-meeting-theory/artwork/source/concepts/s02-v0.2/bad-timing.png. Not release-approved."
+    },
+    {
       "source": "shared/artwork/digital-book/dating-algorithm/mainBook.webp",
       "public_path": "assets/digital-book/dating-algorithm/mainBook.webp",
       "sha256_at_intake": "efb4fe90f32b53021ca6944a4d869245d9a1a98dad8f7ae6892f247824d53745",
