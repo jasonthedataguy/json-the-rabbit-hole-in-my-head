@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "event_id": "JP-CHAPTER-INTAKE-20261210-01",
+  "occurred_at": "2026-12-10",
+  "owner_project": "JP",
+  "issue_key": "JP-1",
+  "event_type": "reader_integration",
+  "actor": {
+    "type": "agent",
+    "reference": "ChatGPT at founder request"
+  },
+  "action": "add two reader entries with temporary art",
+  "outcome": "integration commit prepared; publication and full QA pending",
+  "previous_state": "36 entries",
+  "new_state": "38 entries in proposed integration",
+  "source_commit": "32a035d178cc52d7d75873e0f0c82234789eaf11",
+  "approval_refs": [
+    {
+      "origin": "founder request in Publishing & IP conversation",
+      "scope": "Add both new chapters to digital book, using temporary artwork template; no separate publication channel or final art approval"
+    }
+  ],
+  "artifact_refs": [
+    {
+      "slug": "parallel-universe",
+      "number": "36",
+      "version": "v05",
+      "source_sha256": "de67384231fc3b1ae4dc18dc9037ec40f7b5d469de476b819427a675721e5340",
+      "reader_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
+      "portal_sha256": "e0cce09c2426f9c4b70db70709328bddc1350e7de693d888b2852119c632b728",
+      "spread_sha256": "55b08dc974f65bbc1155d371e45a7c8a53e9afcd58e8cedd94cc047a0cb7deef",
+      "rights": "author-supplied manuscript; third-party rights not separately assessed"
+    },
+    {
+      "slug": "same-word",
+      "number": "37",
+      "version": "v03",
+      "source_sha256": "96d205508a322bc55081f6d62abf77c509a55ad65a6afc03563900becc459b4c",
+      "reader_sha256": "0a23d6c6675f4103c665025769f363f9d505ac284eab30c847eb176c66aea1dd",
+      "portal_sha256": "0805636c03a52924110509c32742e04738028008b95255ac3d6860c89d54188a",
+      "spread_sha256": "b62b8caf7c00d127a91a6467f729ac7de2ad67dac7067fe4fffbcb986edf073e",
+      "rights": "author-supplied manuscript; third-party rights not separately assessed"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "type": "git_source",
+      "commit": "32a035d178cc52d7d75873e0f0c82234789eaf11",
+      "verification": "independently_verified"
+    },
+    {
+      "type": "git_blob",
+      "verification": "independently_verified",
+      "blobs": [
+        "6b97452d37b9f8adbb5e26c0de111d6a69b8a000",
+        "fbd92036dfa90d365d9a433838798032ff760a2f",
+        "1a3778e5afbdd499c8765a9b8fc52f9a1babe39c",
+        "45a403c72ee5ae4ae47ebd02ebff52d5cec406c6",
+        "53a53a533b945276893f63cbc93af909602b6bf0",
+        "aed182ca932c98cab5527c0072c3b42263fce393"
+      ]
+    }
+  ],
+  "next_action": {
+    "owner": "JP",
+    "action": "Run GitHub checks, review reader, verify deployment; final artwork later"
+  }
+}

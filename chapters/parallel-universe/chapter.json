@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "slug": "parallel-universe",
+  "number": "36",
+  "title": "Parallel Universe",
+  "short_title": "Parallel Universe",
+  "part": 5,
+  "language": "vi",
+  "publish": true,
+  "release_stage": "reader-with-temporary-portal",
+  "canonical_text": "source/approved.md",
+  "canonical_path": "#chapter/36",
+  "summary": "Hai nhánh cuộc đời sau một quyết định, giữa những điều đã bỏ lại và những điều không thể biết trước.",
+  "portal": {
+    "scene": "Two paths, an Audi, a travel book and an unfinished story.",
+    "objects": [
+      "fork",
+      "Audi",
+      "book"
+    ],
+    "iconKey": "notebook",
+    "motif": "The fork"
+  },
+  "original_edition": null,
+  "production_status": "Full selected reader text; temporary portal and spread only; final artwork, standalone interactive experience, print, narration, media and release verification pending",
+  "manuscript_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
+  "source_version": "v05"
+}

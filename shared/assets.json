@@ -2334,6 +2334,30 @@
       "public_path": "assets/digital-book/fashion/v5.2/f00-with-observer-clean-alpha-lossless.webp",
       "sha256_at_intake": "278c4e3c4b5b59c8d1ff36819bf945bad1e9b8854c98894eab8e657bf99a9354",
       "provenance": "Fashion F00 V5.2: founder-reviewed source-preserving alpha-only correction to the 2026-11-17 with-observer portal, keeping segmented pink/navy book rim, child, and all original RGB pixels. Removes exterior navy background outside the irregular rim; full interior unchanged. Canonical source PNG SHA-256 564bb37197a4bd32a396c49ff041a849404618e1ca30965931e64222af84c7ba (Google Drive file 1zHYelOdtOTtFrinak6mYLFobCK6Eqzia). Lossless WebP SHA-256 278c4e3c4b5b59c8d1ff36819bf945bad1e9b8854c98894eab8e657bf99a9354 matches the PNG pixel-for-pixel in RGBA on decode (Google Drive file 1q4tho8PN-ApuuhUeHbjYQ0KXJO0RmHo6). This update is scoped to the Fashion Chapter 04 opening only; mainBook/map remain V5.1 and F01–F10 and manuscript remain unchanged. V5.0 retained as history."
+    },
+    {
+      "source": "chapters/parallel-universe/artwork/portal/placeholder.svg",
+      "public_path": "assets/digital-book/parallel-universe/placeholder.svg",
+      "sha256_at_intake": "e0cce09c2426f9c4b70db70709328bddc1350e7de693d888b2852119c632b728",
+      "provenance": "Temporary vector placeholder requested 2026-12-10; exact prepared SVG; not final illustration."
+    },
+    {
+      "source": "chapters/parallel-universe/artwork/exports/placeholder-spread.svg",
+      "public_path": "assets/digital-book/parallel-universe/placeholder-spread.svg",
+      "sha256_at_intake": "55b08dc974f65bbc1155d371e45a7c8a53e9afcd58e8cedd94cc047a0cb7deef",
+      "provenance": "Temporary vector placeholder requested 2026-12-10; exact prepared SVG; not final illustration."
+    },
+    {
+      "source": "chapters/same-word/artwork/portal/placeholder.svg",
+      "public_path": "assets/digital-book/same-word/placeholder.svg",
+      "sha256_at_intake": "0805636c03a52924110509c32742e04738028008b95255ac3d6860c89d54188a",
+      "provenance": "Temporary vector placeholder requested 2026-12-10; exact prepared SVG; not final illustration."
+    },
+    {
+      "source": "chapters/same-word/artwork/exports/placeholder-spread.svg",
+      "public_path": "assets/digital-book/same-word/placeholder-spread.svg",
+      "sha256_at_intake": "b62b8caf7c00d127a91a6467f729ac7de2ad67dac7067fe4fffbcb986edf073e",
+      "provenance": "Temporary vector placeholder requested 2026-12-10; exact prepared SVG; not final illustration."
     }
   ]
 }

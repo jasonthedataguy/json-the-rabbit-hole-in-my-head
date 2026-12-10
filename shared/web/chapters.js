@@ -1,4 +1,4 @@
-import { chapters, acts } from './chapter-data.js?v=33';
+import { chapters, acts } from './chapter-data.js?v=34';
 export { chapters, acts };
 
 const iconPaths = {

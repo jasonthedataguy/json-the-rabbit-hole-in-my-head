@@ -407,6 +407,24 @@ export const digitalArt = Object.freeze({
       "assets/digital-book/loi-xin-loi/inline-02.webp?v=4fd6f383ea9b",
       "assets/digital-book/loi-xin-loi/inline-03.webp?v=71f0801aa75c"
     ]
+  },
+  "parallel-universe": {
+    "mainBook": "assets/digital-book/parallel-universe/placeholder.svg",
+    "map": "assets/digital-book/parallel-universe/placeholder.svg",
+    "opening": "assets/digital-book/parallel-universe/placeholder.svg",
+    "hero": "assets/digital-book/parallel-universe/placeholder-spread.svg",
+    "inline": "assets/digital-book/parallel-universe/placeholder-spread.svg",
+    "centre": "assets/digital-book/parallel-universe/placeholder.svg",
+    "extras": []
+  },
+  "same-word": {
+    "mainBook": "assets/digital-book/same-word/placeholder.svg",
+    "map": "assets/digital-book/same-word/placeholder.svg",
+    "opening": "assets/digital-book/same-word/placeholder.svg",
+    "hero": "assets/digital-book/same-word/placeholder-spread.svg",
+    "inline": "assets/digital-book/same-word/placeholder-spread.svg",
+    "centre": "assets/digital-book/same-word/placeholder.svg",
+    "extras": []
   }
 });
 export const digitalRing = "assets/digital-book/rotating-ring-no-observer.png?v=8479fd4c3f38";
