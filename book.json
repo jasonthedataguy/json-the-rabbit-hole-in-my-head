@@ -40,7 +40,9 @@
     "command-respect",
     "lone-wolf",
     "co-nhung-thu-chi-khi-minh-roi-di-roi-moi-nhin-thay",
-    "loi-xin-loi"
+    "loi-xin-loi",
+    "parallel-universe",
+    "same-word"
   ],
   "archive_chapters": [],
   "introduction": {
@@ -156,7 +158,7 @@
       "key": "under_revision",
       "name": "under_revision | Những thứ bị bỏ sót",
       "color": "#a8b8a0",
-      "range": "31–35"
+      "range": "31–37"
     }
   ],
   "design": "shared/design.json",

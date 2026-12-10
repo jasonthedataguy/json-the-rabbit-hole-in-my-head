@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "slug": "same-word",
+  "number": "37",
+  "title": "Same Word",
+  "short_title": "Same Word",
+  "part": 5,
+  "language": "vi",
+  "publish": true,
+  "release_stage": "reader-with-temporary-portal",
+  "canonical_text": "source/approved.md",
+  "canonical_path": "#chapter/37",
+  "summary": "Từ những trò chơi phải thắng đến niềm vui khi hai người cùng chơi.",
+  "portal": {
+    "scene": "A Caro board and two matching words.",
+    "objects": [
+      "Caro board",
+      "two words",
+      "high five"
+    ],
+    "iconKey": "notebook",
+    "motif": "Beefsteak"
+  },
+  "original_edition": null,
+  "production_status": "Full selected reader text; temporary portal and spread only; final artwork, standalone interactive experience, print, narration, media and release verification pending",
+  "manuscript_sha256": "0a23d6c6675f4103c665025769f363f9d505ac284eab30c847eb176c66aea1dd",
+  "source_version": "v03"
+}
