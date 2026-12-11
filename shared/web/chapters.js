@@ -1,4 +1,4 @@
-import { chapters, acts } from './chapter-data.js?v=34';
+import { chapters, acts } from './chapter-data.js?v=35';
 export { chapters, acts };
 
 const iconPaths = {
@@ -61,6 +61,7 @@ const palettes = {
   3:['#ca9996','#7e536c','#d2ae9e','#a55c58','#dcbd99','#31364d'],
   4:['#ae604e','#3b5361','#c88a65','#997d68','#dcc2a2','#253641'],
   5:['#a4b59d','#547e7d','#d2bf9d','#9d8d75','#c6c6a9','#2b4851'],
+  6:['#87a79b','#ca8b78','#f3e8d4','#34485a','#d9cdb8','#17283e'],
 };
 
 const circle = (x,y,r,fill,stroke='none',sw=1) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;

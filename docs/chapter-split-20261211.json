@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "event_id": "JP-CHAPTER-SPLIT-20261211-01",
+  "occurred_at": "2026-12-11",
+  "owner_project": "JP",
+  "issue_key": "JP-1",
+  "event_type": "reader_restructure",
+  "actor": {
+    "type": "agent",
+    "reference": "ChatGPT at founder request"
+  },
+  "action": "Split the two already published manuscripts into eleven prefixed chapters in Part VI",
+  "outcome": "proposed integration; release QA pending",
+  "source_commit": "dfb997bfe80fde28ece34760cb76cec1e64a322d",
+  "approval_refs": [
+    {
+      "origin": "Founder approved structure, names, numbering and digital reader update in conversation",
+      "scope": "Split existing reader prose, arc prefixes and Part VI; temporary artwork, not additional unpublished manuscripts"
+    }
+  ],
+  "artifact_refs": [
+    {
+      "slug": "parallel-universe",
+      "number": "36",
+      "title": "Parallel Universe - The Fork",
+      "arc": "Parallel Universe",
+      "source_slug": "parallel-universe",
+      "source_sections": [
+        1,
+        1
+      ],
+      "source_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
+      "reader_sha256": "0e01a545066ec8b6078c90fc430c0a48cb92752a4bf291f8a008cc7665c15395",
+      "portal_sha256": "16a5896b4877ec3ea57b0abe3bf9f7abbd3e208c22258f09a54ac672866e4599",
+      "spread_sha256": "cbdadcc03d954f958af12b6653007961cb4efa3d2ffe46e09bef46bfe1fcb6b9"
+    },
+    {
+      "slug": "three-builders",
+      "number": "37",
+      "title": "Parallel Universe - Three Builders",
+      "arc": "Parallel Universe",
+      "source_slug": "parallel-universe",
+      "source_sections": [
+        2,
+        2
+      ],
+      "source_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
+      "reader_sha256": "e22b38456384d18487fc5f58d516a8701d93ddf3a8108360a32d766ff21f547c",
+      "portal_sha256": "029c2152ca5ea9928e9cf9e6c0aee1780e8fb558cff4ae2ea28d674a71906182",
+      "spread_sha256": "90801beffd18a8a3b315f601e54e19ef737f0a32d2e6b776350e306cf5012395"
+    },
+    {
+      "slug": "the-life-i-didnt-live",
+      "number": "38",
+      "title": "Parallel Universe - The Life I Didn't Live",
+      "arc": "Parallel Universe",
+      "source_slug": "parallel-universe",
+      "source_sections": [
+        3,
+        4
+      ],
+      "source_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
+      "reader_sha256": "026d063a90500373bedb7a77eb29147b9f5dd636a34c21cc860c7a60878155c8",
+      "portal_sha256": "c3b6ffea1d1c0451cc9132140090f4b903d838abbc104e3054e987a5fca1faa1",
+      "spread_sha256": "16dcf2eec15306f3aed249b5f57f65c780ffbaa3795804bd9c971a7c8d36adf0"
+    },
+    {
+      "slug": "the-last-song",
+      "number": "39",
+      "title": "Parallel Universe - The Last Song",
+      "arc": "Parallel Universe",
+      "source_slug": "parallel-universe",
+      "source_sections": [
+        5,
+        5
+      ],
+      "source_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
+      "reader_sha256": "a066e4a38a4360b5ba1ab22ffb6efc19b4a5ae1dea9f0626c5baafdc398807f7",
+      "portal_sha256": "de3c5d2bdc0f70aeb225deb57e92bf174797bb0ff95ee231e7861fbc7baf1a2a",
+      "spread_sha256": "d98fd480969b6f1fd767e9c642f66420e7b7ef776b3d4be9add4acaa0d3bb608"
+    },
+    {
+      "slug": "the-number-they-forgot-to-revoke",
+      "number": "40",
+      "title": "Parallel Universe - The Number They Forgot to Revoke",
+      "arc": "Parallel Universe",
+      "source_slug": "parallel-universe",
+      "source_sections": [
+        6,
+        6
+      ],
+      "source_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
+      "reader_sha256": "1ff348b0e367ec4dfd1e011af229f8723cd3fea54a2225d2ad63034b5c3316fa",
+      "portal_sha256": "babdc62930e1cfd4a0480113c75133025feebe99b4d071d909a4ece47accf661",
+      "spread_sha256": "596f2037b4bca68227a903dd6b9075aec7438bd81f8546036ccd3a9aaa923ca5"
+    },
+    {
+      "slug": "the-city-i-didnt-leave",
+      "number": "41",
+      "title": "Parallel Universe - The City I Didn't Leave",
+      "arc": "Parallel Universe",
+      "source_slug": "parallel-universe",
+      "source_sections": [
+        7,
+        8
+      ],
+      "source_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
+      "reader_sha256": "015be6ff75e44800086ebf7de927c252236bcaaa267110d1386baa0aca709267",
+      "portal_sha256": "fb9ab54ce238b47d017be988d612c4c0a186fab42f6bceb94d565a207b598db1",
+      "spread_sha256": "6eac0b3f377a2ea8063076d772a2d9d03b740b52f3eac96547cc6980ff8d0b9c"
+    },
+    {
+      "slug": "the-things-we-misunderstood",
+      "number": "42",
+      "title": "Parallel Universe - The Things We Misunderstood",
+      "arc": "Parallel Universe",
+      "source_slug": "parallel-universe",
+      "source_sections": [
+        9,
+        9
+      ],
+      "source_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
+      "reader_sha256": "af45e003c0df63c519247cc5f37f5380fb444823ddbc6e4a0d83978e26eca16d",
+      "portal_sha256": "d7926544d57929b932b3f903e6f8bd2f19b6de4ebbe679b00a775c433747eb77",
+      "spread_sha256": "7c4df840869baab287fa6af141772354803b340c61a497174fe93ddae6b676bd"
+    },
+    {
+      "slug": "friday-to-monday",
+      "number": "43",
+      "title": "Parallel Universe - Friday to Monday",
+      "arc": "Parallel Universe",
+      "source_slug": "parallel-universe",
+      "source_sections": [
+        10,
+        11
+      ],
+      "source_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
+      "reader_sha256": "4527d018298f2999271d37ee466bde055dedb22b3b625df9ca147d962bf577b2",
+      "portal_sha256": "edc82bdc7d5b3dd513173f09179c5e966c8ed5b6041e49e7ca5b84d6f42d3c40",
+      "spread_sha256": "01f339f95bf38f75d594eac37f9d3241341486b0f44153ed0366612c0137bab3"
+    },
+    {
+      "slug": "merge-conflict",
+      "number": "44",
+      "title": "Parallel Universe - Merge Conflict",
+      "arc": "Parallel Universe",
+      "source_slug": "parallel-universe",
+      "source_sections": [
+        12,
+        12
+      ],
+      "source_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
+      "reader_sha256": "f0d6c67cfcf6988ec794300cc473d9344dbc8359299a5371a3e04661b6736140",
+      "portal_sha256": "eb695f7b73718ba55ed0614bcbf469a0beb765e5ecbf5671b8bbc434a5e60d1a",
+      "spread_sha256": "ea6ce6f6fa39a15d3c8f55111c09d6bf8cee83901675888fed11332fe8f0e1b8"
+    },
+    {
+      "slug": "four-or-five",
+      "number": "45",
+      "title": "Same Word - Four or Five",
+      "arc": "Same Word",
+      "source_slug": "same-word",
+      "source_sections": [
+        1,
+        2
+      ],
+      "source_sha256": "0a23d6c6675f4103c665025769f363f9d505ac284eab30c847eb176c66aea1dd",
+      "reader_sha256": "7352326f7ae2cfc942dfe19f6a1c06fe21925b78d86b1e6ba6ef2bfefa949b7d",
+      "portal_sha256": "664d58ee459aa02d6611992247624ec53f020d577c5df227411bb29b7733a217",
+      "spread_sha256": "1c4224419d60c8557c68a7575c992300de9db37b568f058aa92ebf0e8dd0239f"
+    },
+    {
+      "slug": "same-word",
+      "number": "46",
+      "title": "Same Word - The Game I No Longer Care About Winning",
+      "arc": "Same Word",
+      "source_slug": "same-word",
+      "source_sections": [
+        3,
+        6
+      ],
+      "source_sha256": "0a23d6c6675f4103c665025769f363f9d505ac284eab30c847eb176c66aea1dd",
+      "reader_sha256": "a480e4494149d346ddee3ae96c640b576f037c73000284b222db0d6c120df206",
+      "portal_sha256": "7cf3008cf29a0dbfcbc1e70a0e483ce7a5b04aa3a79bbaed434e39c366847e8f",
+      "spread_sha256": "c7938d4d0eb5b501b763b23875c171b496a4aa40984a0460a8c61ce5bcca8297"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "type": "git_source",
+      "commit": "dfb997bfe80fde28ece34760cb76cec1e64a322d",
+      "verification": "independently_verified"
+    },
+    {
+      "type": "review_package",
+      "verification": "independently_verified",
+      "detail": "All 11 reader SHA-256 hashes match review package with requested prefixed headings; original source hashes preserved."
+    }
+  ],
+  "next_action": {
+    "owner": "JP",
+    "action": "Verify build and live reader following merge; final artwork and planned Waking Up Together With You manuscripts pending."
+  },
+  "decisions": {
+    "part_title": "A life outside the model",
+    "legacy_url": "Stable slug read/same-word moves to #chapter/46; old #chapter/37 now Three Builders per approved sequence.",
+    "introduction": "Author-supplied introduction retained verbatim; closing line still describes original ending at An Apology, flagged for separate author review.",
+    "planned": "Four planned chapters not published without selected manuscripts."
+  }
+}

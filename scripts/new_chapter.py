@@ -18,8 +18,8 @@ def create_chapter(root, slug, title, number=None, part=None, archive=False):
         expected = f'{len(registry["chapters"]):02d}'
         if len(registry['chapters']) >= 99:
             raise ValueError('All 99 two-digit portal slots already exist; edit a chapter folder or use --archive')
-        if number != expected or part not in range(1, 6):
-            raise ValueError(f'Use the next free editorial slot {expected} and a part from 1 to 5')
+        if number != expected or part not in {p['id'] for p in registry.get('parts', [])}:
+            raise ValueError(f'Use the next free editorial slot {expected} and a registered book part')
     shutil.copytree(root / 'templates/chapter', destination)
     for directory in PRODUCT_DIRS:
         target = destination / directory

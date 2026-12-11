@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "slug": "the-things-we-misunderstood",
+  "number": "42",
+  "title": "Parallel Universe - The Things We Misunderstood",
+  "short_title": "Parallel Universe",
+  "part": 6,
+  "language": "vi",
+  "publish": true,
+  "release_stage": "reader-with-temporary-portal",
+  "canonical_text": "source/approved.md",
+  "canonical_path": "#chapter/42",
+  "summary": "Misunderstanding and a conversation.",
+  "portal": {
+    "scene": "Misunderstanding and a conversation.",
+    "objects": [],
+    "iconKey": "notebook",
+    "motif": "MISUNDERSTOOD"
+  },
+  "original_edition": null,
+  "production_status": "Reader-ready split; temporary artwork only; final artwork and other products pending",
+  "manuscript_sha256": "af45e003c0df63c519247cc5f37f5380fb444823ddbc6e4a0d83978e26eca16d",
+  "source_version": "v05",
+  "arc": "Parallel Universe",
+  "source_sections": [
+    9,
+    9
+  ],
+  "split_from": {
+    "slug": "parallel-universe",
+    "commit": "dfb997bfe80fde28ece34760cb76cec1e64a322d",
+    "sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade"
+  }
+}

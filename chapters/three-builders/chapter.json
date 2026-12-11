@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "slug": "three-builders",
+  "number": "37",
+  "title": "Parallel Universe - Three Builders",
+  "short_title": "Parallel Universe",
+  "part": 6,
+  "language": "vi",
+  "publish": true,
+  "release_stage": "reader-with-temporary-portal",
+  "canonical_text": "source/approved.md",
+  "canonical_path": "#chapter/37",
+  "summary": "The team before the battlefield.",
+  "portal": {
+    "scene": "The team before the battlefield.",
+    "objects": [],
+    "iconKey": "notebook",
+    "motif": "THREE BUILDERS"
+  },
+  "original_edition": null,
+  "production_status": "Reader-ready split; temporary artwork only; final artwork and other products pending",
+  "manuscript_sha256": "e22b38456384d18487fc5f58d516a8701d93ddf3a8108360a32d766ff21f547c",
+  "source_version": "v05",
+  "arc": "Parallel Universe",
+  "source_sections": [
+    2,
+    2
+  ],
+  "split_from": {
+    "slug": "parallel-universe",
+    "commit": "dfb997bfe80fde28ece34760cb76cec1e64a322d",
+    "sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade"
+  }
+}

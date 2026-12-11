@@ -2358,6 +2358,138 @@
       "public_path": "assets/digital-book/same-word/placeholder-spread.svg",
       "sha256_at_intake": "b62b8caf7c00d127a91a6467f729ac7de2ad67dac7067fe4fffbcb986edf073e",
       "provenance": "Temporary vector placeholder requested 2026-12-10; exact prepared SVG; not final illustration."
+    },
+    {
+      "source": "chapters/parallel-universe/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/parallel-universe/split-portal.svg",
+      "sha256_at_intake": "16a5896b4877ec3ea57b0abe3bf9f7abbd3e208c22258f09a54ac672866e4599",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/parallel-universe/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/parallel-universe/split-spread.svg",
+      "sha256_at_intake": "cbdadcc03d954f958af12b6653007961cb4efa3d2ffe46e09bef46bfe1fcb6b9",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/three-builders/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/three-builders/split-portal.svg",
+      "sha256_at_intake": "029c2152ca5ea9928e9cf9e6c0aee1780e8fb558cff4ae2ea28d674a71906182",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/three-builders/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/three-builders/split-spread.svg",
+      "sha256_at_intake": "90801beffd18a8a3b315f601e54e19ef737f0a32d2e6b776350e306cf5012395",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/the-life-i-didnt-live/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/the-life-i-didnt-live/split-portal.svg",
+      "sha256_at_intake": "c3b6ffea1d1c0451cc9132140090f4b903d838abbc104e3054e987a5fca1faa1",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/the-life-i-didnt-live/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/the-life-i-didnt-live/split-spread.svg",
+      "sha256_at_intake": "16dcf2eec15306f3aed249b5f57f65c780ffbaa3795804bd9c971a7c8d36adf0",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/the-last-song/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/the-last-song/split-portal.svg",
+      "sha256_at_intake": "de3c5d2bdc0f70aeb225deb57e92bf174797bb0ff95ee231e7861fbc7baf1a2a",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/the-last-song/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/the-last-song/split-spread.svg",
+      "sha256_at_intake": "d98fd480969b6f1fd767e9c642f66420e7b7ef776b3d4be9add4acaa0d3bb608",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/the-number-they-forgot-to-revoke/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/the-number-they-forgot-to-revoke/split-portal.svg",
+      "sha256_at_intake": "babdc62930e1cfd4a0480113c75133025feebe99b4d071d909a4ece47accf661",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/the-number-they-forgot-to-revoke/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/the-number-they-forgot-to-revoke/split-spread.svg",
+      "sha256_at_intake": "596f2037b4bca68227a903dd6b9075aec7438bd81f8546036ccd3a9aaa923ca5",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/the-city-i-didnt-leave/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/the-city-i-didnt-leave/split-portal.svg",
+      "sha256_at_intake": "fb9ab54ce238b47d017be988d612c4c0a186fab42f6bceb94d565a207b598db1",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/the-city-i-didnt-leave/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/the-city-i-didnt-leave/split-spread.svg",
+      "sha256_at_intake": "6eac0b3f377a2ea8063076d772a2d9d03b740b52f3eac96547cc6980ff8d0b9c",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/the-things-we-misunderstood/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/the-things-we-misunderstood/split-portal.svg",
+      "sha256_at_intake": "d7926544d57929b932b3f903e6f8bd2f19b6de4ebbe679b00a775c433747eb77",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/the-things-we-misunderstood/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/the-things-we-misunderstood/split-spread.svg",
+      "sha256_at_intake": "7c4df840869baab287fa6af141772354803b340c61a497174fe93ddae6b676bd",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/friday-to-monday/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/friday-to-monday/split-portal.svg",
+      "sha256_at_intake": "edc82bdc7d5b3dd513173f09179c5e966c8ed5b6041e49e7ca5b84d6f42d3c40",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/friday-to-monday/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/friday-to-monday/split-spread.svg",
+      "sha256_at_intake": "01f339f95bf38f75d594eac37f9d3241341486b0f44153ed0366612c0137bab3",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/merge-conflict/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/merge-conflict/split-portal.svg",
+      "sha256_at_intake": "eb695f7b73718ba55ed0614bcbf469a0beb765e5ecbf5671b8bbc434a5e60d1a",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/merge-conflict/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/merge-conflict/split-spread.svg",
+      "sha256_at_intake": "ea6ce6f6fa39a15d3c8f55111c09d6bf8cee83901675888fed11332fe8f0e1b8",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/four-or-five/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/four-or-five/split-portal.svg",
+      "sha256_at_intake": "664d58ee459aa02d6611992247624ec53f020d577c5df227411bb29b7733a217",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/four-or-five/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/four-or-five/split-spread.svg",
+      "sha256_at_intake": "1c4224419d60c8557c68a7575c992300de9db37b568f058aa92ebf0e8dd0239f",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/same-word/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/same-word/split-portal.svg",
+      "sha256_at_intake": "7cf3008cf29a0dbfcbc1e70a0e483ce7a5b04aa3a79bbaed434e39c366847e8f",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/same-word/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/same-word/split-spread.svg",
+      "sha256_at_intake": "c7938d4d0eb5b501b763b23875c171b496a4aa40984a0460a8c61ce5bcca8297",
+      "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
     }
   ]
 }

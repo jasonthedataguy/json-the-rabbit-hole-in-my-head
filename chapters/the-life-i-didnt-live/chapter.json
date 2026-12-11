@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "slug": "the-life-i-didnt-live",
+  "number": "38",
+  "title": "Parallel Universe - The Life I Didn't Live",
+  "short_title": "Parallel Universe",
+  "part": 6,
+  "language": "vi",
+  "publish": true,
+  "release_stage": "reader-with-temporary-portal",
+  "canonical_text": "source/approved.md",
+  "canonical_path": "#chapter/38",
+  "summary": "A counterfactual life and a trip not taken.",
+  "portal": {
+    "scene": "A counterfactual life and a trip not taken.",
+    "objects": [],
+    "iconKey": "notebook",
+    "motif": "TWO PATHS"
+  },
+  "original_edition": null,
+  "production_status": "Reader-ready split; temporary artwork only; final artwork and other products pending",
+  "manuscript_sha256": "026d063a90500373bedb7a77eb29147b9f5dd636a34c21cc860c7a60878155c8",
+  "source_version": "v05",
+  "arc": "Parallel Universe",
+  "source_sections": [
+    3,
+    4
+  ],
+  "split_from": {
+    "slug": "parallel-universe",
+    "commit": "dfb997bfe80fde28ece34760cb76cec1e64a322d",
+    "sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade"
+  }
+}
