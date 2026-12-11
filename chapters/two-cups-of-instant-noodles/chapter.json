@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "slug": "two-cups-of-instant-noodles",
+  "number": "48",
+  "title": "Waking Up Together With You - Two Cups of Instant Noodles",
+  "short_title": "Waking Up Together With You",
+  "part": 6,
+  "language": "vi",
+  "publish": true,
+  "release_stage": "reader-with-temporary-portal",
+  "canonical_text": "source/approved.md",
+  "canonical_path": "#chapter/48",
+  "summary": "Two cups of noodles, different preferences, and ordinary acts of care.",
+  "portal": {
+    "scene": "Two cups of noodles, different preferences, and ordinary acts of care.",
+    "objects": [],
+    "iconKey": "bowl",
+    "motif": "Two cups"
+  },
+  "original_edition": null,
+  "production_status": "Author-selected reader draft; temporary artwork only; final artwork and other products pending",
+  "manuscript_sha256": "ee7bd088df04f6deec380d58d7071190bfb66d504870dd82a077ffc428db1c7f",
+  "source_version": "reader-draft-v02-20261211",
+  "arc": "Waking Up Together With You",
+  "source_draft": {
+    "filename": "39-two-cups-of-instant-noodles.md",
+    "sha256": "22ae76a9135136fcfd05a0a9b3c5e3acd2b59049cfabe6c35a2774fe6b8b3303",
+    "change": "Markdown heading only; body preserved exactly"
+  }
+}

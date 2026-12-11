@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "slug": "the-hanoi-i-remember",
+  "number": "49",
+  "title": "Waking Up Together With You - The Hanoi I Remember",
+  "short_title": "Waking Up Together With You",
+  "part": 6,
+  "language": "vi",
+  "publish": true,
+  "release_stage": "reader-with-temporary-portal",
+  "canonical_text": "source/approved.md",
+  "canonical_path": "#chapter/49",
+  "summary": "Returning to the city of childhood and making new memories on its familiar streets.",
+  "portal": {
+    "scene": "Returning to the city of childhood and making new memories on its familiar streets.",
+    "objects": [],
+    "iconKey": "bridge",
+    "motif": "Two cities"
+  },
+  "original_edition": null,
+  "production_status": "Author-selected reader draft; temporary artwork only; final artwork and other products pending",
+  "manuscript_sha256": "f714def5a25ec4f0d9e1fecb8461ee5cb44ff9f309f71900b4beb67c00d6c65b",
+  "source_version": "reader-draft-v02-20261211",
+  "arc": "Waking Up Together With You",
+  "source_draft": {
+    "filename": "40-the-hanoi-i-remember.md",
+    "sha256": "ccc3018da547bd200ab14892ed2fea70ceca34d814b33af02c56590e272b969e",
+    "change": "Markdown heading only; body preserved exactly"
+  }
+}

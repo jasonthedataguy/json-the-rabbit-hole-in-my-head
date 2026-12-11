@@ -2490,6 +2490,54 @@
       "public_path": "assets/digital-book/same-word/split-spread.svg",
       "sha256_at_intake": "c7938d4d0eb5b501b763b23875c171b496a4aa40984a0460a8c61ce5bcca8297",
       "provenance": "Temporary arc template, 2026-12-11. No final illustration approval."
+    },
+    {
+      "source": "chapters/waking-up-together-with-you/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/waking-up-together-with-you/split-portal.svg",
+      "sha256_at_intake": "fa16609671e9b74e76e5e9383bcba72d1acd6bd4f07b90c5c4bc57c4600e754e",
+      "provenance": "Temporary vector chapter placeholder; 2026-12-11. Not approved final artwork."
+    },
+    {
+      "source": "chapters/waking-up-together-with-you/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/waking-up-together-with-you/split-spread.svg",
+      "sha256_at_intake": "d48873dc0034b541082589d36af0325f566d43debf7cd726776e34911c95fdc1",
+      "provenance": "Temporary vector chapter placeholder; 2026-12-11. Not approved final artwork."
+    },
+    {
+      "source": "chapters/two-cups-of-instant-noodles/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/two-cups-of-instant-noodles/split-portal.svg",
+      "sha256_at_intake": "cfb8e55d5bd79c0596d94ced32995e4928376ce9c1a79158e3c241735e875509",
+      "provenance": "Temporary vector chapter placeholder; 2026-12-11. Not approved final artwork."
+    },
+    {
+      "source": "chapters/two-cups-of-instant-noodles/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/two-cups-of-instant-noodles/split-spread.svg",
+      "sha256_at_intake": "743f35eb7931742365a4ff85cc0414b14170d23e87e7e6a9c39fb8bf75c83cf6",
+      "provenance": "Temporary vector chapter placeholder; 2026-12-11. Not approved final artwork."
+    },
+    {
+      "source": "chapters/the-hanoi-i-remember/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/the-hanoi-i-remember/split-portal.svg",
+      "sha256_at_intake": "a2594f5e9d3540ca8a0256298d5050416548ce22b54a428ff25fce78c8c7dd40",
+      "provenance": "Temporary vector chapter placeholder; 2026-12-11. Not approved final artwork."
+    },
+    {
+      "source": "chapters/the-hanoi-i-remember/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/the-hanoi-i-remember/split-spread.svg",
+      "sha256_at_intake": "b0732ae74c3d294f386e803233ebc81b895a08be824887e10ba2f7b3db1dbb85",
+      "provenance": "Temporary vector chapter placeholder; 2026-12-11. Not approved final artwork."
+    },
+    {
+      "source": "chapters/lovely-day/artwork/portal/split-portal.svg",
+      "public_path": "assets/digital-book/lovely-day/split-portal.svg",
+      "sha256_at_intake": "600ec19678d0a78c78725042e38d83cfa842b0880f0b4ab308df7866d879b113",
+      "provenance": "Temporary vector chapter placeholder; 2026-12-11. Not approved final artwork."
+    },
+    {
+      "source": "chapters/lovely-day/artwork/exports/split-spread.svg",
+      "public_path": "assets/digital-book/lovely-day/split-spread.svg",
+      "sha256_at_intake": "9a13121357f7828f1116b30c1fefcfc3d7919ed92648f89cd2802eaca7850331",
+      "provenance": "Temporary vector chapter placeholder; 2026-12-11. Not approved final artwork."
     }
   ]
 }

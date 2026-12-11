@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "event_id": "JP-WUTWY-20261211-01",
+  "occurred_at": "2026-12-11",
+  "owner_project": "JP",
+  "issue_key": "JP-1",
+  "actor": {
+    "type": "agent",
+    "reference": "ChatGPT at founder request"
+  },
+  "event_type": "reader_integration",
+  "action": "Append only the four remaining chapters in the Waking Up Together With You arc; preserve existing chapters 00–46",
+  "source_commit": "1345c7672da3c8d9f1d68569e1892149826ef48e",
+  "approval_refs": [
+    {
+      "origin": "Founder request in conversation: parallel univers and same words are separated already, lets keep the last 4 and update them to the digital book",
+      "scope": "Four selected reader manuscripts and book navigation; heading normalization and temporary placeholders only; no final artwork, other derivatives, or other platforms"
+    }
+  ],
+  "artifact_refs": [
+    {
+      "slug": "waking-up-together-with-you",
+      "number": "47",
+      "title": "Waking Up Together With You - The Ghost I Used to Wake Up With",
+      "arc": "Waking Up Together With You",
+      "source_filename": "38-waking-up-together-with-you.md",
+      "source_sha256": "681f9df346a32d77b52eff77a8c3706fba9e52e707b85535c6f562ecea9d23ba",
+      "reader_sha256": "cabf88cf62d33e91ab57c0b56d2dc41d52a7b3953727a5f689b51fd31ad272e1",
+      "portal_sha256": "fa16609671e9b74e76e5e9383bcba72d1acd6bd4f07b90c5c4bc57c4600e754e",
+      "spread_sha256": "d48873dc0034b541082589d36af0325f566d43debf7cd726776e34911c95fdc1"
+    },
+    {
+      "slug": "two-cups-of-instant-noodles",
+      "number": "48",
+      "title": "Waking Up Together With You - Two Cups of Instant Noodles",
+      "arc": "Waking Up Together With You",
+      "source_filename": "39-two-cups-of-instant-noodles.md",
+      "source_sha256": "22ae76a9135136fcfd05a0a9b3c5e3acd2b59049cfabe6c35a2774fe6b8b3303",
+      "reader_sha256": "ee7bd088df04f6deec380d58d7071190bfb66d504870dd82a077ffc428db1c7f",
+      "portal_sha256": "cfb8e55d5bd79c0596d94ced32995e4928376ce9c1a79158e3c241735e875509",
+      "spread_sha256": "743f35eb7931742365a4ff85cc0414b14170d23e87e7e6a9c39fb8bf75c83cf6"
+    },
+    {
+      "slug": "the-hanoi-i-remember",
+      "number": "49",
+      "title": "Waking Up Together With You - The Hanoi I Remember",
+      "arc": "Waking Up Together With You",
+      "source_filename": "40-the-hanoi-i-remember.md",
+      "source_sha256": "ccc3018da547bd200ab14892ed2fea70ceca34d814b33af02c56590e272b969e",
+      "reader_sha256": "f714def5a25ec4f0d9e1fecb8461ee5cb44ff9f309f71900b4beb67c00d6c65b",
+      "portal_sha256": "a2594f5e9d3540ca8a0256298d5050416548ce22b54a428ff25fce78c8c7dd40",
+      "spread_sha256": "b0732ae74c3d294f386e803233ebc81b895a08be824887e10ba2f7b3db1dbb85"
+    },
+    {
+      "slug": "lovely-day",
+      "number": "50",
+      "title": "Waking Up Together With You - Lovely Day",
+      "arc": "Waking Up Together With You",
+      "source_filename": "41-lovely-day.md",
+      "source_sha256": "b2246ef7519de5f564cbc2337afa75101e6e8d169d361a91f752e5d241a4b1aa",
+      "reader_sha256": "0254dcf315de0fb3b41372993e49b28687a3a9bf0dc7ecaebacb1206170331f5",
+      "portal_sha256": "600ec19678d0a78c78725042e38d83cfa842b0880f0b4ab308df7866d879b113",
+      "spread_sha256": "9a13121357f7828f1116b30c1fefcfc3d7919ed92648f89cd2802eaca7850331"
+    }
+  ],
+  "outcome": "Proposed reader integration, build and deployment verification pending",
+  "next_action": "Review CI and merge/deploy only after verification"
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "slug": "lovely-day",
+  "number": "50",
+  "title": "Waking Up Together With You - Lovely Day",
+  "short_title": "Waking Up Together With You",
+  "part": 6,
+  "language": "vi",
+  "publish": true,
+  "release_stage": "reader-with-temporary-portal",
+  "canonical_text": "source/approved.md",
+  "canonical_path": "#chapter/50",
+  "summary": "An airport gift, a snowflake necklace, and the beginning of a first relationship.",
+  "portal": {
+    "scene": "An airport gift, a snowflake necklace, and the beginning of a first relationship.",
+    "objects": [],
+    "iconKey": "heart",
+    "motif": "Blue snowflake"
+  },
+  "original_edition": null,
+  "production_status": "Author-selected reader draft; temporary artwork only; final artwork and other products pending",
+  "manuscript_sha256": "0254dcf315de0fb3b41372993e49b28687a3a9bf0dc7ecaebacb1206170331f5",
+  "source_version": "reader-draft-v02-20261211",
+  "arc": "Waking Up Together With You",
+  "source_draft": {
+    "filename": "41-lovely-day.md",
+    "sha256": "b2246ef7519de5f564cbc2337afa75101e6e8d169d361a91f752e5d241a4b1aa",
+    "change": "Markdown heading only; body preserved exactly"
+  }
+}

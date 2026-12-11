@@ -506,6 +506,42 @@ export const digitalArt = Object.freeze({
     "inline": "assets/digital-book/four-or-five/split-spread.svg",
     "centre": "assets/digital-book/four-or-five/split-portal.svg",
     "extras": []
+  },
+  "waking-up-together-with-you": {
+    "mainBook": "assets/digital-book/waking-up-together-with-you/split-portal.svg",
+    "map": "assets/digital-book/waking-up-together-with-you/split-portal.svg",
+    "opening": "assets/digital-book/waking-up-together-with-you/split-portal.svg",
+    "hero": "assets/digital-book/waking-up-together-with-you/split-spread.svg",
+    "inline": "assets/digital-book/waking-up-together-with-you/split-spread.svg",
+    "centre": "assets/digital-book/waking-up-together-with-you/split-portal.svg",
+    "extras": []
+  },
+  "two-cups-of-instant-noodles": {
+    "mainBook": "assets/digital-book/two-cups-of-instant-noodles/split-portal.svg",
+    "map": "assets/digital-book/two-cups-of-instant-noodles/split-portal.svg",
+    "opening": "assets/digital-book/two-cups-of-instant-noodles/split-portal.svg",
+    "hero": "assets/digital-book/two-cups-of-instant-noodles/split-spread.svg",
+    "inline": "assets/digital-book/two-cups-of-instant-noodles/split-spread.svg",
+    "centre": "assets/digital-book/two-cups-of-instant-noodles/split-portal.svg",
+    "extras": []
+  },
+  "the-hanoi-i-remember": {
+    "mainBook": "assets/digital-book/the-hanoi-i-remember/split-portal.svg",
+    "map": "assets/digital-book/the-hanoi-i-remember/split-portal.svg",
+    "opening": "assets/digital-book/the-hanoi-i-remember/split-portal.svg",
+    "hero": "assets/digital-book/the-hanoi-i-remember/split-spread.svg",
+    "inline": "assets/digital-book/the-hanoi-i-remember/split-spread.svg",
+    "centre": "assets/digital-book/the-hanoi-i-remember/split-portal.svg",
+    "extras": []
+  },
+  "lovely-day": {
+    "mainBook": "assets/digital-book/lovely-day/split-portal.svg",
+    "map": "assets/digital-book/lovely-day/split-portal.svg",
+    "opening": "assets/digital-book/lovely-day/split-portal.svg",
+    "hero": "assets/digital-book/lovely-day/split-spread.svg",
+    "inline": "assets/digital-book/lovely-day/split-spread.svg",
+    "centre": "assets/digital-book/lovely-day/split-portal.svg",
+    "extras": []
   }
 });
 export const digitalRing = "assets/digital-book/rotating-ring-no-observer.png?v=8479fd4c3f38";
