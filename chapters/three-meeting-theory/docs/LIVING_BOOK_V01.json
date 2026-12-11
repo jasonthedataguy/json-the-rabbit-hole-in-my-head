@@ -1,0 +1,63 @@
+{
+  "event_id": "JP-three-meeting-theory-living-book-20261211-v01",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "actor": "ChatGPT, at founder request",
+  "chapter": {
+    "slug": "three-meeting-theory",
+    "editorial_id": "18",
+    "original_edition": "15",
+    "manuscript_sha256": "b5b27a3d38118db90eb440f12b095a44fc66a73e631e7ca1f5f232b4c65651c2",
+    "base_commit": "e300654d2d2e931fd423c916af26709abe7c878a"
+  },
+  "scope": "Founder selected the five review illustrations for digital-book integration and private Drive storage; film source recipe prepared. No new social, print or public release approval inferred.",
+  "status": "source integration proposed; public deployment and film rendering not verified",
+  "dimensions": [
+    1672,
+    941
+  ],
+  "assets": [
+    {
+      "id": "S01",
+      "source_review_filename": "TMT-review-S01.jpg",
+      "chapter_path": "artwork/scenes/living-book-v01/s01-first.jpg",
+      "sha256": "6699a8b332437f20d4c08d72b79caf52e23bcfe07fac65f3eba4c4872c0b9832",
+      "git_blob": "76ecdc618607b2dfb9451584689d9b6010aa0359",
+      "manuscript_anchor": "Lần gặp đầu tiên,"
+    },
+    {
+      "id": "S02",
+      "source_review_filename": "TMT-review-S02.jpg",
+      "chapter_path": "artwork/scenes/living-book-v01/s02-second.jpg",
+      "sha256": "478414b4247e9432c2a0e4421b88d5959a0c9efefe2a278e42bee454dd7eafb5",
+      "git_blob": "e1407451fa8be0e4e9fcfa763276a588d6dc85b4",
+      "manuscript_anchor": "Lần gặp thứ hai,"
+    },
+    {
+      "id": "S03",
+      "source_review_filename": "TMT-review-S03.jpg",
+      "chapter_path": "artwork/scenes/living-book-v01/s03-third.jpg",
+      "sha256": "8e1f2b7b49639d52ad8d09a13ed1eef2bc3d34a98d5281e059c28d8acd90e932",
+      "git_blob": "58fcd7aca64a15456022b9fe894495a22dcd6d13",
+      "manuscript_anchor": "Lần gặp thứ ba,"
+    },
+    {
+      "id": "S04",
+      "source_review_filename": "TMT-review-S04.jpg",
+      "chapter_path": "artwork/scenes/living-book-v01/s04-city.jpg",
+      "sha256": "1ad9e8ca49029ecc034eb96b26c5693b577e64a7759de22c14758a95aeaae191",
+      "git_blob": "854760d2fde92a52cabf0e59ec7be98eca4da09e",
+      "manuscript_anchor": "Anh không biết sẽ tới bao giờ,"
+    },
+    {
+      "id": "S05",
+      "source_review_filename": "TMT-S05-revised-stage.png",
+      "chapter_path": "artwork/scenes/living-book-v01/s05-yellow.png",
+      "sha256": "73350f3ea60743f16740ac8d2da2f9e4b4d83c57630873814b1b6f4b61f315d8",
+      "git_blob": "31939b5c0c93f3c38afe39da5c44ca1b73087d7a",
+      "manuscript_anchor": "Dù bất cứ nơi đâu,"
+    }
+  ],
+  "historical": "Existing portal, source manuscript, previous scene index and files, released/preview video, social and print artifacts remain unchanged. S05 is latest composited review candidate selected by founder for integration.",
+  "next": "PR validation, browser review and scoped deployment approval; regenerate movie separately."
+}

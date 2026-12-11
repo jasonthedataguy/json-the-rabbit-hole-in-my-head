@@ -2,7 +2,7 @@ import { chapters, renderIcon, renderPortal, renderPortalScene } from './chapter
 import { identity, introduction, parts, chapterNotes } from './book.js?v=32';
 import { PortalRing } from './ring.js?v=10';
 import { renderPortalPicture, renderPortalFrame, renderFramedPortal } from './portal-art.js?v=59';
-import { digitalArt, digitalCoverPortal, digitalCoverRing, digitalCoverJason } from './digital-art.js?v=11';
+import { digitalArt, digitalCoverPortal, digitalCoverRing, digitalCoverJason } from './digital-art.js?v=12';
 import { commerce } from './commerce.js?v=1';
 
 const $ = selector => document.querySelector(selector);
@@ -44,6 +44,19 @@ const chapterArtCopy = {
 function insertBodyArt(prose,slug,cover=false){
   const art=digitalArt[slug];if(!art||!prose)return;
   const paragraphs=[...prose.children].filter(node=>node.tagName==='P');
+  // Three Meeting Theory: exact manuscript-anchored, full-width Living Book scenes.
+  if(slug==='three-meeting-theory'&&Array.isArray(art.placements)){
+    for(const scene of art.placements){
+      const anchor=paragraphs.find(node=>node.textContent.normalize('NFC').replace(/\s+/g,' ').includes(scene.anchor.normalize('NFC')));
+      if(!anchor){console.warn('Missing Three Meeting Theory art anchor:',scene.id);continue;}
+      const figure=document.createElement('figure');
+      figure.className='digital-book-inline digital-book-three-meeting-scene'+(cover?' digital-book-inline-cover':'');
+      figure.dataset.artId=scene.id;
+      figure.innerHTML=`<img src="${esc(scene.src)}" alt="${esc(scene.alt)}" width="1672" height="941" loading="lazy" decoding="async"><figcaption>${esc(scene.caption)}</figcaption>`;
+      anchor.after(figure);
+    }
+    return;
+  }
   // Fashion V0.5: exact manuscript-anchored illustrations, not fixed paragraph offsets.
   // This leaves all other chapter placement behaviour untouched.
   if(slug==='fashion'&&Array.isArray(art.placements)){
@@ -249,6 +262,8 @@ function renderChapter(id){
     // Fashion F00 is the chapter portal, not a second hero illustration.
     // F01 is placed after its manuscript anchor by insertBodyArt.
     if(chapter.slug==='fashion'){
+      banner?.remove();
+    }else if(chapter.slug==='three-meeting-theory'){
       banner?.remove();
     }else{
       const hero=document.createElement('figure');hero.className='digital-book-hero';
@@ -496,6 +511,8 @@ function renderCoverReadingPage(page){
       const existing=pageNode.querySelector('figure');
       if(slug==='fashion'){
         // No second F00 image or legacy banner in the page-turn reader.
+        existing?.remove();
+      }else if(slug==='three-meeting-theory'){
         existing?.remove();
       }else{
         const hero=document.createElement('figure');hero.className='digital-book-cover-hero';

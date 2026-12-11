@@ -36,27 +36,27 @@
       "segments": [
         {
           "text": "we are just background characters",
-          "scene": "artwork/scenes/first.jpg",
+          "scene": "artwork/scenes/living-book-v01/s01-first.jpg",
           "duration": 4.2
         },
         {
           "text": "with a spark between both of us",
-          "scene": "artwork/scenes/second.jpg",
+          "scene": "artwork/scenes/living-book-v01/s02-second.jpg",
           "duration": 4.2
         },
         {
           "text": "Anh không biết sẽ tới bao giờ, nhưng anh vẫn sẽ chờ.",
-          "scene": "artwork/scenes/third.jpg",
+          "scene": "artwork/scenes/living-book-v01/s03-third.jpg",
           "duration": 4.2
         },
         {
           "text": "trên đường phố New York",
-          "scene": "artwork/scenes/city.jpg",
+          "scene": "artwork/scenes/living-book-v01/s04-city.jpg",
           "duration": 4.2
         },
         {
           "text": "em hãy mặc một chiếc váy vàng màu hoa hướng dương để anh có thể nhận ra em ngay trong đám đông nhé.",
-          "scene": "artwork/scenes/yellow.jpg",
+          "scene": "artwork/scenes/living-book-v01/s05-yellow.png",
           "duration": 7.2
         }
       ]
