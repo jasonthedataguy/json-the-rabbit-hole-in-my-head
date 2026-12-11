@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "slug": "waking-up-together-with-you",
+  "number": "47",
+  "title": "Waking Up Together With You - The Ghost I Used to Wake Up With",
+  "short_title": "Waking Up Together With You",
+  "part": 6,
+  "language": "vi",
+  "publish": true,
+  "release_stage": "reader-with-temporary-portal",
+  "canonical_text": "source/approved.md",
+  "canonical_path": "#chapter/47",
+  "summary": "Two years of waking with a memory; two mornings in Hanoi and the fear of forgetting.",
+  "portal": {
+    "scene": "Two years of waking with a memory; two mornings in Hanoi and the fear of forgetting.",
+    "objects": [],
+    "iconKey": "bed",
+    "motif": "Morning light"
+  },
+  "original_edition": null,
+  "production_status": "Author-selected reader draft; temporary artwork only; final artwork and other products pending",
+  "manuscript_sha256": "cabf88cf62d33e91ab57c0b56d2dc41d52a7b3953727a5f689b51fd31ad272e1",
+  "source_version": "reader-draft-v02-20261211",
+  "arc": "Waking Up Together With You",
+  "source_draft": {
+    "filename": "38-waking-up-together-with-you.md",
+    "sha256": "681f9df346a32d77b52eff77a8c3706fba9e52e707b85535c6f562ecea9d23ba",
+    "change": "Markdown heading only; body preserved exactly"
+  }
+}

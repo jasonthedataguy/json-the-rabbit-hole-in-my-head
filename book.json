@@ -51,7 +51,11 @@
     "friday-to-monday",
     "merge-conflict",
     "four-or-five",
-    "same-word"
+    "same-word",
+    "waking-up-together-with-you",
+    "two-cups-of-instant-noodles",
+    "the-hanoi-i-remember",
+    "lovely-day"
   ],
   "archive_chapters": [],
   "introduction": {
@@ -181,7 +185,7 @@
       "key": "out_of_sample",
       "name": "out_of_sample | A life outside the model",
       "color": "#87a79b",
-      "range": "36–46"
+      "range": "36–50"
     }
   ],
   "design": "shared/design.json",
