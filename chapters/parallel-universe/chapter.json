@@ -2,27 +2,33 @@
   "schema_version": 2,
   "slug": "parallel-universe",
   "number": "36",
-  "title": "Parallel Universe",
+  "title": "Parallel Universe - The Fork",
   "short_title": "Parallel Universe",
-  "part": 5,
+  "part": 6,
   "language": "vi",
   "publish": true,
   "release_stage": "reader-with-temporary-portal",
   "canonical_text": "source/approved.md",
   "canonical_path": "#chapter/36",
-  "summary": "Hai nhánh cuộc đời sau một quyết định, giữa những điều đã bỏ lại và những điều không thể biết trước.",
+  "summary": "A decision and two possible lives.",
   "portal": {
-    "scene": "Two paths, an Audi, a travel book and an unfinished story.",
-    "objects": [
-      "fork",
-      "Audi",
-      "book"
-    ],
+    "scene": "A decision and two possible lives.",
+    "objects": [],
     "iconKey": "notebook",
-    "motif": "The fork"
+    "motif": "FORK"
   },
   "original_edition": null,
-  "production_status": "Full selected reader text; temporary portal and spread only; final artwork, standalone interactive experience, print, narration, media and release verification pending",
-  "manuscript_sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade",
-  "source_version": "v05"
+  "production_status": "Reader-ready split; temporary artwork only; final artwork and other products pending",
+  "manuscript_sha256": "0e01a545066ec8b6078c90fc430c0a48cb92752a4bf291f8a008cc7665c15395",
+  "source_version": "v05",
+  "arc": "Parallel Universe",
+  "source_sections": [
+    1,
+    1
+  ],
+  "split_from": {
+    "slug": "parallel-universe",
+    "commit": "dfb997bfe80fde28ece34760cb76cec1e64a322d",
+    "sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade"
+  }
 }

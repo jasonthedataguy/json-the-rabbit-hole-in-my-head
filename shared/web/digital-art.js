@@ -46,85 +46,85 @@ export const digitalArt = Object.freeze({
     "extras": []
   },
   "fashion": {
-      "mainBook": "assets/digital-book/fashion/v5.1/f00-without-observer-clean-edge.webp?v=da0b51263d9b",
-      "map": "assets/digital-book/fashion/v5.1/f00-without-observer-clean-edge.webp?v=da0b51263d9b",
-      "opening": "assets/digital-book/fashion/v5.2/f00-with-observer-clean-alpha-lossless.webp?v=278c4e3c4b5b",
-      "hero": null,
-      "inline": "assets/digital-book/fashion/inline.webp?v=7ccd2040f3d6",
-      "centre": "assets/digital-book/fashion/v1.1/f00-centre.webp?v=19b77fb410ca",
-      "extras": [],
-      "placements": [
-          {
-              "id": "F01",
-              "src": "assets/digital-book/fashion/v1.3/f01-sneaker-dream.webp?v=5a80feba402a",
-              "anchor": "Một đôi giày đôi khi không chỉ là một đôi giày.",
-              "caption": "Một đôi giày đôi khi là hình ảnh của người mình muốn trở thành.",
-              "alt": "Một chàng trai đứng trước bộ sưu tập sneakers trong căn phòng mơ ước, nhìn đôi giày đỏ-trắng ở giữa tủ trưng bày phát sáng."
-          },
-          {
-              "id": "F02",
-              "src": "assets/digital-book/fashion/v1.1/f02-triple-mirror.webp?v=186b424ea8ec",
-              "anchor": "Ba thứ ấy nghe thì có vẻ giống nhau, nhưng hình như không hoàn toàn là một.",
-              "caption": "Mình là ai, mình muốn trở thành ai, và muốn người khác nhìn thấy ai?",
-              "alt": "Ba tấm gương phản chiếu các phiên bản khác nhau của cùng một chàng trai."
-          },
-          {
-              "id": "F03",
-              "src": "assets/digital-book/fashion/v1.1/f03-trend-machine.webp?v=02aebd5ad4d1",
-              "anchor": "Cứ thế, từ một sở thích, fashion đôi khi trở thành một cuộc đua",
-              "caption": "Mỗi mùa một xu hướng mới; chiếc vạch đích của ham muốn cứ lùi xa.",
-              "alt": "Vòng băng chuyền thời trang xoay quanh người trẻ giữa giày dép, quần áo và những bộ sưu tập."
-          },
-          {
-              "id": "F04",
-              "src": "assets/digital-book/fashion/v1.1/f04-wardrobe-classroom.webp?v=55cf30f7c8e5",
-              "anchor": "Rồi dần dần từ đống đồ mình copy của thiên hạ mới hình thành được",
-              "caption": "Học theo người khác cũng có thể là bước đầu tìm ra style của mình.",
-              "alt": "Người trẻ học và thử những bộ trang phục khác nhau trong căn phòng đầy bản vẽ và vải mẫu."
-          },
-          {
-              "id": "F05",
-              "src": "assets/digital-book/fashion/v1.1/f05-life-rulebook.webp?v=ca79326c0f19",
-              "anchor": "Một công việc có prestige, một mức thu nhập đáng mơ ước",
-              "caption": "Đôi khi ta chọn một cuộc đời giống như chọn một bộ đồ vừa mắt người khác.",
-              "alt": "Tủ quần áo biến thành các ngăn chứa biểu tượng sự nghiệp, nhà cửa, hôn nhân và thành đạt."
-          },
-          {
-              "id": "F06",
-              "src": "assets/digital-book/fashion/v1.1/f06-imagined-expectations.webp?v=8d5f60733397",
-              "anchor": "Chúng ta có thể dành rất nhiều thời gian và công sức để trở thành một người",
-              "caption": "Có những kỳ vọng chưa từng được nói ra — chỉ do mình hình dung.",
-              "alt": "Người trẻ ngồi dưới ánh đèn, xung quanh là những bóng người như được phóng chiếu từ suy nghĩ."
-          },
-          {
-              "id": "F07",
-              "src": "assets/digital-book/fashion/v1.1/f07-authenticity-paradox.webp?v=6251aee8c97c",
-              "anchor": "Mình có thể dành cả đời để chứng minh mình không sống theo kỳ vọng",
-              "caption": "Thoát khỏi một chiếc nhãn đôi khi lại là bắt đầu mang một chiếc nhãn khác.",
-              "alt": "Người trẻ mặc đồ tối giản ngồi giữa các trang phục đã bỏ lại, phía sau là quầng sáng tượng trưng cho một danh tính mới."
-          },
-          {
-              "id": "F08",
-              "src": "assets/digital-book/fashion/v1.1/f08-invisible-logo.webp?v=d9233b778a4d",
-              "anchor": "Có khi chỉ là đổi từ một cái logo trên áo sang một thứ logo vô hình khác mà thôi.",
-              "caption": "Logo trên áo có thể biến mất; logo trong câu chuyện về bản thân thì chưa chắc.",
-              "alt": "Những mảnh ký ức, chuyến đi và thành tựu kết thành một biểu tượng vô hình quanh ngực chàng trai."
-          },
-          {
-              "id": "F09",
-              "src": "assets/digital-book/fashion/v1.1/f09-dads-wardrobe.webp?v=326627ba0b71",
-              "anchor": "Believe me or not, cái cảm giác lục tủ đồ của bố bạn",
-              "caption": "Một món đồ được thừa hưởng vẫn có thể trở thành của riêng mình.",
-              "alt": "Chàng trai nâng một chiếc áo cũ sờn vải từ tủ đồ của bố trong ánh sáng ấm áp."
-          },
-          {
-              "id": "F10",
-              "src": "assets/digital-book/fashion/v1.1/f10-open-identity.webp?v=8b684864fe92",
-              "anchor": "Is the person I’m trying to become really the person I want to be?",
-              "caption": "Không nhất thiết phải có câu trả lời; điều quan trọng là còn dám tự hỏi.",
-              "alt": "Người trẻ đứng trước đường hầm tối phản chiếu nhiều phiên bản có thể có của mình, không lối đi nào được chọn."
-          }
-      ]
+    "mainBook": "assets/digital-book/fashion/v5.1/f00-without-observer-clean-edge.webp?v=da0b51263d9b",
+    "map": "assets/digital-book/fashion/v5.1/f00-without-observer-clean-edge.webp?v=da0b51263d9b",
+    "opening": "assets/digital-book/fashion/v5.2/f00-with-observer-clean-alpha-lossless.webp?v=278c4e3c4b5b",
+    "hero": null,
+    "inline": "assets/digital-book/fashion/inline.webp?v=7ccd2040f3d6",
+    "centre": "assets/digital-book/fashion/v1.1/f00-centre.webp?v=19b77fb410ca",
+    "extras": [],
+    "placements": [
+      {
+        "id": "F01",
+        "src": "assets/digital-book/fashion/v1.3/f01-sneaker-dream.webp?v=5a80feba402a",
+        "anchor": "Một đôi giày đôi khi không chỉ là một đôi giày.",
+        "caption": "Một đôi giày đôi khi là hình ảnh của người mình muốn trở thành.",
+        "alt": "Một chàng trai đứng trước bộ sưu tập sneakers trong căn phòng mơ ước, nhìn đôi giày đỏ-trắng ở giữa tủ trưng bày phát sáng."
+      },
+      {
+        "id": "F02",
+        "src": "assets/digital-book/fashion/v1.1/f02-triple-mirror.webp?v=186b424ea8ec",
+        "anchor": "Ba thứ ấy nghe thì có vẻ giống nhau, nhưng hình như không hoàn toàn là một.",
+        "caption": "Mình là ai, mình muốn trở thành ai, và muốn người khác nhìn thấy ai?",
+        "alt": "Ba tấm gương phản chiếu các phiên bản khác nhau của cùng một chàng trai."
+      },
+      {
+        "id": "F03",
+        "src": "assets/digital-book/fashion/v1.1/f03-trend-machine.webp?v=02aebd5ad4d1",
+        "anchor": "Cứ thế, từ một sở thích, fashion đôi khi trở thành một cuộc đua",
+        "caption": "Mỗi mùa một xu hướng mới; chiếc vạch đích của ham muốn cứ lùi xa.",
+        "alt": "Vòng băng chuyền thời trang xoay quanh người trẻ giữa giày dép, quần áo và những bộ sưu tập."
+      },
+      {
+        "id": "F04",
+        "src": "assets/digital-book/fashion/v1.1/f04-wardrobe-classroom.webp?v=55cf30f7c8e5",
+        "anchor": "Rồi dần dần từ đống đồ mình copy của thiên hạ mới hình thành được",
+        "caption": "Học theo người khác cũng có thể là bước đầu tìm ra style của mình.",
+        "alt": "Người trẻ học và thử những bộ trang phục khác nhau trong căn phòng đầy bản vẽ và vải mẫu."
+      },
+      {
+        "id": "F05",
+        "src": "assets/digital-book/fashion/v1.1/f05-life-rulebook.webp?v=ca79326c0f19",
+        "anchor": "Một công việc có prestige, một mức thu nhập đáng mơ ước",
+        "caption": "Đôi khi ta chọn một cuộc đời giống như chọn một bộ đồ vừa mắt người khác.",
+        "alt": "Tủ quần áo biến thành các ngăn chứa biểu tượng sự nghiệp, nhà cửa, hôn nhân và thành đạt."
+      },
+      {
+        "id": "F06",
+        "src": "assets/digital-book/fashion/v1.1/f06-imagined-expectations.webp?v=8d5f60733397",
+        "anchor": "Chúng ta có thể dành rất nhiều thời gian và công sức để trở thành một người",
+        "caption": "Có những kỳ vọng chưa từng được nói ra — chỉ do mình hình dung.",
+        "alt": "Người trẻ ngồi dưới ánh đèn, xung quanh là những bóng người như được phóng chiếu từ suy nghĩ."
+      },
+      {
+        "id": "F07",
+        "src": "assets/digital-book/fashion/v1.1/f07-authenticity-paradox.webp?v=6251aee8c97c",
+        "anchor": "Mình có thể dành cả đời để chứng minh mình không sống theo kỳ vọng",
+        "caption": "Thoát khỏi một chiếc nhãn đôi khi lại là bắt đầu mang một chiếc nhãn khác.",
+        "alt": "Người trẻ mặc đồ tối giản ngồi giữa các trang phục đã bỏ lại, phía sau là quầng sáng tượng trưng cho một danh tính mới."
+      },
+      {
+        "id": "F08",
+        "src": "assets/digital-book/fashion/v1.1/f08-invisible-logo.webp?v=d9233b778a4d",
+        "anchor": "Có khi chỉ là đổi từ một cái logo trên áo sang một thứ logo vô hình khác mà thôi.",
+        "caption": "Logo trên áo có thể biến mất; logo trong câu chuyện về bản thân thì chưa chắc.",
+        "alt": "Những mảnh ký ức, chuyến đi và thành tựu kết thành một biểu tượng vô hình quanh ngực chàng trai."
+      },
+      {
+        "id": "F09",
+        "src": "assets/digital-book/fashion/v1.1/f09-dads-wardrobe.webp?v=326627ba0b71",
+        "anchor": "Believe me or not, cái cảm giác lục tủ đồ của bố bạn",
+        "caption": "Một món đồ được thừa hưởng vẫn có thể trở thành của riêng mình.",
+        "alt": "Chàng trai nâng một chiếc áo cũ sờn vải từ tủ đồ của bố trong ánh sáng ấm áp."
+      },
+      {
+        "id": "F10",
+        "src": "assets/digital-book/fashion/v1.1/f10-open-identity.webp?v=8b684864fe92",
+        "anchor": "Is the person I’m trying to become really the person I want to be?",
+        "caption": "Không nhất thiết phải có câu trả lời; điều quan trọng là còn dám tự hỏi.",
+        "alt": "Người trẻ đứng trước đường hầm tối phản chiếu nhiều phiên bản có thể có của mình, không lối đi nào được chọn."
+      }
+    ]
   },
   "flow": {
     "mainBook": "assets/digital-book/flow/mainBook.webp?v=681f7a3ed00b",
@@ -409,21 +409,102 @@ export const digitalArt = Object.freeze({
     ]
   },
   "parallel-universe": {
-    "mainBook": "assets/digital-book/parallel-universe/placeholder.svg",
-    "map": "assets/digital-book/parallel-universe/placeholder.svg",
-    "opening": "assets/digital-book/parallel-universe/placeholder.svg",
-    "hero": "assets/digital-book/parallel-universe/placeholder-spread.svg",
-    "inline": "assets/digital-book/parallel-universe/placeholder-spread.svg",
-    "centre": "assets/digital-book/parallel-universe/placeholder.svg",
+    "mainBook": "assets/digital-book/parallel-universe/split-portal.svg",
+    "map": "assets/digital-book/parallel-universe/split-portal.svg",
+    "opening": "assets/digital-book/parallel-universe/split-portal.svg",
+    "hero": "assets/digital-book/parallel-universe/split-spread.svg",
+    "inline": "assets/digital-book/parallel-universe/split-spread.svg",
+    "centre": "assets/digital-book/parallel-universe/split-portal.svg",
     "extras": []
   },
   "same-word": {
-    "mainBook": "assets/digital-book/same-word/placeholder.svg",
-    "map": "assets/digital-book/same-word/placeholder.svg",
-    "opening": "assets/digital-book/same-word/placeholder.svg",
-    "hero": "assets/digital-book/same-word/placeholder-spread.svg",
-    "inline": "assets/digital-book/same-word/placeholder-spread.svg",
-    "centre": "assets/digital-book/same-word/placeholder.svg",
+    "mainBook": "assets/digital-book/same-word/split-portal.svg",
+    "map": "assets/digital-book/same-word/split-portal.svg",
+    "opening": "assets/digital-book/same-word/split-portal.svg",
+    "hero": "assets/digital-book/same-word/split-spread.svg",
+    "inline": "assets/digital-book/same-word/split-spread.svg",
+    "centre": "assets/digital-book/same-word/split-portal.svg",
+    "extras": []
+  },
+  "three-builders": {
+    "mainBook": "assets/digital-book/three-builders/split-portal.svg",
+    "map": "assets/digital-book/three-builders/split-portal.svg",
+    "opening": "assets/digital-book/three-builders/split-portal.svg",
+    "hero": "assets/digital-book/three-builders/split-spread.svg",
+    "inline": "assets/digital-book/three-builders/split-spread.svg",
+    "centre": "assets/digital-book/three-builders/split-portal.svg",
+    "extras": []
+  },
+  "the-life-i-didnt-live": {
+    "mainBook": "assets/digital-book/the-life-i-didnt-live/split-portal.svg",
+    "map": "assets/digital-book/the-life-i-didnt-live/split-portal.svg",
+    "opening": "assets/digital-book/the-life-i-didnt-live/split-portal.svg",
+    "hero": "assets/digital-book/the-life-i-didnt-live/split-spread.svg",
+    "inline": "assets/digital-book/the-life-i-didnt-live/split-spread.svg",
+    "centre": "assets/digital-book/the-life-i-didnt-live/split-portal.svg",
+    "extras": []
+  },
+  "the-last-song": {
+    "mainBook": "assets/digital-book/the-last-song/split-portal.svg",
+    "map": "assets/digital-book/the-last-song/split-portal.svg",
+    "opening": "assets/digital-book/the-last-song/split-portal.svg",
+    "hero": "assets/digital-book/the-last-song/split-spread.svg",
+    "inline": "assets/digital-book/the-last-song/split-spread.svg",
+    "centre": "assets/digital-book/the-last-song/split-portal.svg",
+    "extras": []
+  },
+  "the-number-they-forgot-to-revoke": {
+    "mainBook": "assets/digital-book/the-number-they-forgot-to-revoke/split-portal.svg",
+    "map": "assets/digital-book/the-number-they-forgot-to-revoke/split-portal.svg",
+    "opening": "assets/digital-book/the-number-they-forgot-to-revoke/split-portal.svg",
+    "hero": "assets/digital-book/the-number-they-forgot-to-revoke/split-spread.svg",
+    "inline": "assets/digital-book/the-number-they-forgot-to-revoke/split-spread.svg",
+    "centre": "assets/digital-book/the-number-they-forgot-to-revoke/split-portal.svg",
+    "extras": []
+  },
+  "the-city-i-didnt-leave": {
+    "mainBook": "assets/digital-book/the-city-i-didnt-leave/split-portal.svg",
+    "map": "assets/digital-book/the-city-i-didnt-leave/split-portal.svg",
+    "opening": "assets/digital-book/the-city-i-didnt-leave/split-portal.svg",
+    "hero": "assets/digital-book/the-city-i-didnt-leave/split-spread.svg",
+    "inline": "assets/digital-book/the-city-i-didnt-leave/split-spread.svg",
+    "centre": "assets/digital-book/the-city-i-didnt-leave/split-portal.svg",
+    "extras": []
+  },
+  "the-things-we-misunderstood": {
+    "mainBook": "assets/digital-book/the-things-we-misunderstood/split-portal.svg",
+    "map": "assets/digital-book/the-things-we-misunderstood/split-portal.svg",
+    "opening": "assets/digital-book/the-things-we-misunderstood/split-portal.svg",
+    "hero": "assets/digital-book/the-things-we-misunderstood/split-spread.svg",
+    "inline": "assets/digital-book/the-things-we-misunderstood/split-spread.svg",
+    "centre": "assets/digital-book/the-things-we-misunderstood/split-portal.svg",
+    "extras": []
+  },
+  "friday-to-monday": {
+    "mainBook": "assets/digital-book/friday-to-monday/split-portal.svg",
+    "map": "assets/digital-book/friday-to-monday/split-portal.svg",
+    "opening": "assets/digital-book/friday-to-monday/split-portal.svg",
+    "hero": "assets/digital-book/friday-to-monday/split-spread.svg",
+    "inline": "assets/digital-book/friday-to-monday/split-spread.svg",
+    "centre": "assets/digital-book/friday-to-monday/split-portal.svg",
+    "extras": []
+  },
+  "merge-conflict": {
+    "mainBook": "assets/digital-book/merge-conflict/split-portal.svg",
+    "map": "assets/digital-book/merge-conflict/split-portal.svg",
+    "opening": "assets/digital-book/merge-conflict/split-portal.svg",
+    "hero": "assets/digital-book/merge-conflict/split-spread.svg",
+    "inline": "assets/digital-book/merge-conflict/split-spread.svg",
+    "centre": "assets/digital-book/merge-conflict/split-portal.svg",
+    "extras": []
+  },
+  "four-or-five": {
+    "mainBook": "assets/digital-book/four-or-five/split-portal.svg",
+    "map": "assets/digital-book/four-or-five/split-portal.svg",
+    "opening": "assets/digital-book/four-or-five/split-portal.svg",
+    "hero": "assets/digital-book/four-or-five/split-spread.svg",
+    "inline": "assets/digital-book/four-or-five/split-spread.svg",
+    "centre": "assets/digital-book/four-or-five/split-portal.svg",
     "extras": []
   }
 });

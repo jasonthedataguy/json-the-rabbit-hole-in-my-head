@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "slug": "four-or-five",
+  "number": "45",
+  "title": "Same Word - Four or Five",
+  "short_title": "Same Word",
+  "part": 6,
+  "language": "vi",
+  "publish": true,
+  "release_stage": "reader-with-temporary-portal",
+  "canonical_text": "source/approved.md",
+  "canonical_path": "#chapter/45",
+  "summary": "Caro and the need to win.",
+  "portal": {
+    "scene": "Caro and the need to win.",
+    "objects": [],
+    "iconKey": "notebook",
+    "motif": "FOUR OR FIVE"
+  },
+  "original_edition": null,
+  "production_status": "Reader-ready split; temporary artwork only; final artwork and other products pending",
+  "manuscript_sha256": "7352326f7ae2cfc942dfe19f6a1c06fe21925b78d86b1e6ba6ef2bfefa949b7d",
+  "source_version": "v03",
+  "arc": "Same Word",
+  "source_sections": [
+    1,
+    2
+  ],
+  "split_from": {
+    "slug": "same-word",
+    "commit": "dfb997bfe80fde28ece34760cb76cec1e64a322d",
+    "sha256": "0a23d6c6675f4103c665025769f363f9d505ac284eab30c847eb176c66aea1dd"
+  }
+}

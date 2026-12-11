@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "slug": "the-city-i-didnt-leave",
+  "number": "41",
+  "title": "Parallel Universe - The City I Didn't Leave",
+  "short_title": "Parallel Universe",
+  "part": 6,
+  "language": "vi",
+  "publish": true,
+  "release_stage": "reader-with-temporary-portal",
+  "canonical_text": "source/approved.md",
+  "canonical_path": "#chapter/41",
+  "summary": "A picnic, a bus, a boat and an exhibition.",
+  "portal": {
+    "scene": "A picnic, a bus, a boat and an exhibition.",
+    "objects": [],
+    "iconKey": "notebook",
+    "motif": "THE CITY"
+  },
+  "original_edition": null,
+  "production_status": "Reader-ready split; temporary artwork only; final artwork and other products pending",
+  "manuscript_sha256": "015be6ff75e44800086ebf7de927c252236bcaaa267110d1386baa0aca709267",
+  "source_version": "v05",
+  "arc": "Parallel Universe",
+  "source_sections": [
+    7,
+    8
+  ],
+  "split_from": {
+    "slug": "parallel-universe",
+    "commit": "dfb997bfe80fde28ece34760cb76cec1e64a322d",
+    "sha256": "e178a06c5c3d69309c18a26d428f8e4b9c665f0a55ce2da6b924e4bf54f64ade"
+  }
+}

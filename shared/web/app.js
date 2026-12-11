@@ -1,17 +1,17 @@
-import { chapters, renderIcon, renderPortal, renderPortalScene } from './chapters.js?v=37';
-import { identity, introduction, parts, chapterNotes } from './book.js?v=31';
+import { chapters, renderIcon, renderPortal, renderPortalScene } from './chapters.js?v=38';
+import { identity, introduction, parts, chapterNotes } from './book.js?v=32';
 import { PortalRing } from './ring.js?v=10';
 import { renderPortalPicture, renderPortalFrame, renderFramedPortal } from './portal-art.js?v=59';
-import { digitalArt, digitalCoverPortal, digitalCoverRing, digitalCoverJason } from './digital-art.js?v=10';
+import { digitalArt, digitalCoverPortal, digitalCoverRing, digitalCoverJason } from './digital-art.js?v=11';
 import { commerce } from './commerce.js?v=1';
 
 const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const introInline = value => esc(value).replace(/\*([^*]+)\*/g,'<em>$1</em>');
-const roman = ['','I','II','III','IV','V'];
+const roman = ['','I','II','III','IV','V','VI'];
 const store = {get(key,fallback){try{return JSON.parse(localStorage.getItem(key)) ?? fallback;}catch{return fallback;}},set(key,value){try{localStorage.setItem(key,JSON.stringify(value));}catch{}}};
-const library = await fetch(new URL('./content/manuscripts.json?v=32',import.meta.url)).then(response=>{
+const library = await fetch(new URL('./content/manuscripts.json?v=33',import.meta.url)).then(response=>{
   if(!response.ok)throw new Error('Unable to load the manuscript.');return response.json();
 });
 const publishedById = new Map(library.chapters.filter(c=>c.editorialId!==null).map(c=>[c.editorialId,c]));
