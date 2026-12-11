@@ -2538,6 +2538,36 @@
       "public_path": "assets/digital-book/lovely-day/split-spread.svg",
       "sha256_at_intake": "9a13121357f7828f1116b30c1fefcfc3d7919ed92648f89cd2802eaca7850331",
       "provenance": "Temporary vector chapter placeholder; 2026-12-11. Not approved final artwork."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/scenes/living-book-v01/s01-first.jpg",
+      "public_path": "assets/digital-book/three-meeting-theory/living-book-v01/s01-first.jpg",
+      "sha256_at_intake": "6699a8b332437f20d4c08d72b79caf52e23bcfe07fac65f3eba4c4872c0b9832",
+      "provenance": "Founder-selected Living Book v01 illustration S01 (2026-12-11); exact TMT-review-S01.jpg review bytes; original portal and prose retained."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/scenes/living-book-v01/s02-second.jpg",
+      "public_path": "assets/digital-book/three-meeting-theory/living-book-v01/s02-second.jpg",
+      "sha256_at_intake": "478414b4247e9432c2a0e4421b88d5959a0c9efefe2a278e42bee454dd7eafb5",
+      "provenance": "Founder-selected Living Book v01 illustration S02 (2026-12-11); exact TMT-review-S02.jpg review bytes; original portal and prose retained."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/scenes/living-book-v01/s03-third.jpg",
+      "public_path": "assets/digital-book/three-meeting-theory/living-book-v01/s03-third.jpg",
+      "sha256_at_intake": "8e1f2b7b49639d52ad8d09a13ed1eef2bc3d34a98d5281e059c28d8acd90e932",
+      "provenance": "Founder-selected Living Book v01 illustration S03 (2026-12-11); exact TMT-review-S03.jpg review bytes; original portal and prose retained."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/scenes/living-book-v01/s04-city.jpg",
+      "public_path": "assets/digital-book/three-meeting-theory/living-book-v01/s04-city.jpg",
+      "sha256_at_intake": "1ad9e8ca49029ecc034eb96b26c5693b577e64a7759de22c14758a95aeaae191",
+      "provenance": "Founder-selected Living Book v01 illustration S04 (2026-12-11); exact TMT-review-S04.jpg review bytes; original portal and prose retained."
+    },
+    {
+      "source": "chapters/three-meeting-theory/artwork/scenes/living-book-v01/s05-yellow.png",
+      "public_path": "assets/digital-book/three-meeting-theory/living-book-v01/s05-yellow.png",
+      "sha256_at_intake": "73350f3ea60743f16740ac8d2da2f9e4b4d83c57630873814b1b6f4b61f315d8",
+      "provenance": "Founder-selected Living Book v01 illustration S05 (2026-12-11); exact TMT-S05-revised-stage.png review bytes; original portal and prose retained."
     }
   ]
 }

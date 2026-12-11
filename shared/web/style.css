@@ -1170,3 +1170,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.15; }
 
 /* Fashion F00 V1.2: the actual image pixels carry transparent alpha.
    No CSS circle mask is applied; preserve the original irregular portal rim. */
+
+/* Three Meeting Theory — preserve the whole 1672 x 941 composition. */
+.digital-book-inline.digital-book-three-meeting-scene img{aspect-ratio:auto;object-fit:contain;height:auto;width:100%}

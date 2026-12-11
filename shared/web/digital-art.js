@@ -247,10 +247,47 @@ export const digitalArt = Object.freeze({
     "mainBook": "assets/digital-book/three-meeting-theory/mainBook.webp?v=486273a870b1",
     "map": "assets/digital-book/three-meeting-theory/map.webp?v=bd606a107dff",
     "opening": "assets/digital-book/three-meeting-theory/opening.webp?v=2de3cf2d0198",
-    "hero": "assets/digital-book/three-meeting-theory/hero.webp?v=19c7af3842bd",
-    "inline": "assets/digital-book/three-meeting-theory/inline.webp?v=86ed3eafa549",
+    "hero": null,
+    "inline": null,
     "centre": "assets/digital-book/three-meeting-theory/centre.webp?v=37a0a022daaf",
-    "extras": []
+    "extras": [],
+    "placements": [
+      {
+        "id": "S01",
+        "anchor": "Lần gặp đầu tiên,",
+        "src": "assets/digital-book/three-meeting-theory/living-book-v01/s01-first.jpg?v=6699a8b33243",
+        "alt": "Two strangers pass on opposite sides of an open-book waterfront promenade.",
+        "caption": "The First Meeting"
+      },
+      {
+        "id": "S02",
+        "anchor": "Lần gặp thứ hai,",
+        "src": "assets/digital-book/three-meeting-theory/living-book-v01/s02-second.jpg?v=478414b4247e",
+        "alt": "Two people in the same waterfront book world share a moment at the café.",
+        "caption": "The Spark"
+      },
+      {
+        "id": "S03",
+        "anchor": "Lần gặp thứ ba,",
+        "src": "assets/digital-book/three-meeting-theory/living-book-v01/s03-third.jpg?v=8e1f2b7b4963",
+        "alt": "The two figures face one another across the pages, imagining a possible third meeting.",
+        "caption": "The Third Meeting"
+      },
+      {
+        "id": "S04",
+        "anchor": "Anh không biết sẽ tới bao giờ,",
+        "src": "assets/digital-book/three-meeting-theory/living-book-v01/s04-city.jpg?v=1ad9e8ca4902",
+        "alt": "A solitary figure looks across the waterfront beside photographs of New York, Paris and Hanoi.",
+        "caption": "Where Will I Find You?"
+      },
+      {
+        "id": "S05",
+        "anchor": "Dù bất cứ nơi đâu,",
+        "src": "assets/digital-book/three-meeting-theory/living-book-v01/s05-yellow.png?v=73350f3ea607",
+        "alt": "A full-body figure in dark shoes looks towards a sunflower-yellow dress among the crowd; the encounter remains imagined.",
+        "caption": "The Sunflower-Yellow Dress"
+      }
+    ]
   },
   "dating-algorithm": {
     "mainBook": "assets/digital-book/dating-algorithm/mainBook.webp?v=efb4fe90f32b",
